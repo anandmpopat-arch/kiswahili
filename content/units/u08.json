@@ -1,0 +1,140 @@
+{
+  "id": "u08",
+  "stage": 1,
+  "number": 8,
+  "title": "Checking the stock",
+  "topic": "Done, already, not yet",
+  "canDo": [
+    "I can ask whether something is done, and say it is done, already done or not done yet.",
+    "I can report damaged, broken or missing goods.",
+    "I can say that I am tired, late or ready, and ask whether someone has eaten."
+  ],
+  "words": [
+    ["tayari", "already; ready"],
+    ["bado", "still; not yet"],
+    ["maliza", "finish"],
+    ["haribika", "be damaged, break down"],
+    ["vunjika", "be broken"],
+    ["potea", "be lost"],
+    ["ondoka", "leave"],
+    ["picha", "photo, picture"],
+    ["uza", "sell"],
+    ["choka", "get tired"]
+  ],
+  "scene": {
+    "en": "You go to the store to check a delivery with Baraka, the storekeeper.",
+    "listenFor": "How many fridges are damaged, and what is wrong with them?",
+    "answer": "Two (mbili). The doors are broken: 'Milango imevunjika.'"
+  },
+  "speakers": {
+    "A": { "name": "You", "voice": "f" },
+    "B": { "name": "Baraka", "voice": "m" }
+  },
+  "you": "A",
+  "dialogue": [
+    { "id": "u08-d01", "who": "A", "sw": "Habari, Baraka. Mzigo umefika?", "en": "Hello, Baraka. Has the delivery arrived?", "check": "Would staff in a Nairobi warehouse call an incoming delivery 'mzigo', or would they just say 'delivery' or 'stock'?", "verbs": [["u-me-fik-a", "it-has-arrive"]] },
+    { "id": "u08-d02", "who": "B", "sw": "Ndiyo, umefika tayari.", "en": "Yes, it has already arrived.", "verbs": [["u-me-fik-a", "it-has-arrive"]] },
+    { "id": "u08-d03", "who": "A", "sw": "Mmehesabu friji?", "en": "Have you all counted the fridges?", "verbs": [["m-me-hesabu", "you.all-have-count"]] },
+    { "id": "u08-d04", "who": "B", "sw": "Bado hatujamaliza.", "en": "We haven't finished yet.", "verbs": [["hatu-ja-maliz-a", "we.not-yet-finish"]] },
+    { "id": "u08-d05", "who": "A", "sw": "Kuna friji ngapi mpaka sasa?", "en": "How many fridges are there so far?" },
+    { "id": "u08-d06", "who": "B", "sw": "Arobaini na mbili, lakini mbili zimeharibika.", "en": "Forty-two, but two are damaged.", "verbs": [["zi-me-harib-ik-a", "they-have-damage-become"]] },
+    { "id": "u08-d07", "who": "A", "sw": "Zimeharibika vipi?", "en": "How are they damaged?", "verbs": [["zi-me-harib-ik-a", "they-have-damage-become"]] },
+    { "id": "u08-d08", "who": "B", "sw": "Milango imevunjika.", "en": "The doors are broken.", "note": "One door is mlango. Several are milango.", "verbs": [["i-me-vunj-ik-a", "they-have-break-become"]] },
+    { "id": "u08-d09", "who": "A", "sw": "Umepiga picha?", "en": "Have you taken photos?", "verbs": [["u-me-pig-a picha", "you-have-hit photo"]] },
+    { "id": "u08-d10", "who": "B", "sw": "Ndiyo, nimepiga picha na nimeandika ripoti.", "en": "Yes, I have taken photos and written a report.", "verbs": [["ni-me-andik-a", "I-have-write"]] },
+    { "id": "u08-d11", "who": "A", "sw": "Kazi nzuri. Dereva ameondoka?", "en": "Good work. Has the driver left?", "verbs": [["a-me-ondok-a", "he-has-leave"]] },
+    { "id": "u08-d12", "who": "B", "sw": "Hapana, hajaondoka bado.", "en": "No, he hasn't left yet.", "verbs": [["ha-ja-ondok-a", "he.not-yet-leave"]] }
+  ],
+  "sentences": [
+    { "id": "u08-s01", "sw": "Mzigo umefika?", "en": "Has the delivery arrived?", "verbs": [["u-me-fik-a", "it-has-arrive"]] },
+    { "id": "u08-s02", "sw": "Mzigo umefika tayari.", "en": "The delivery has already arrived.", "alt": ["Mzigo tayari umefika.", "Tayari mzigo umefika.", "Mzigo umeshafika."], "hear": "You will also hear 'Mzigo umeshafika'. Here -mesha- means 'already'.", "verbs": [["u-me-fik-a", "it-has-arrive"]] },
+    { "id": "u08-s03", "sw": "Umemaliza kazi?", "en": "Have you finished the work? (to one person)", "verbs": [["u-me-maliz-a", "you-have-finish"]] },
+    { "id": "u08-s04", "sw": "Bado hatujamaliza.", "en": "We haven't finished yet.", "alt": ["Hatujamaliza bado.", "Hatujamaliza."], "verbs": [["hatu-ja-maliz-a", "we.not-yet-finish"]] },
+    { "id": "u08-s05", "sw": "Mmehesabu friji zote?", "en": "Have you all counted all the fridges?", "verbs": [["m-me-hesabu", "you.all-have-count"]] },
+    { "id": "u08-s06", "sw": "Bado hatujahesabu.", "en": "We haven't counted yet.", "alt": ["Hatujahesabu bado.", "Hatujahesabu."], "verbs": [["hatu-ja-hesabu", "we.not-yet-count"]] },
+    { "id": "u08-s07", "sw": "Friji mbili zimeharibika.", "en": "Two fridges are damaged.", "verbs": [["zi-me-harib-ik-a", "they-have-damage-become"]] },
+    { "id": "u08-s08", "sw": "Mlango umevunjika.", "en": "The door is broken.", "verbs": [["u-me-vunj-ik-a", "it-has-break-become"]] },
+    { "id": "u08-s09", "sw": "Umepiga picha?", "en": "Have you taken a photo? (to one person)", "note": "Swahili 'hits' a photo, just as it hits a phone.", "verbs": [["u-me-pig-a picha", "you-have-hit photo"]] },
+    { "id": "u08-s10", "sw": "Nimeandika ripoti.", "en": "I have written the report.", "verbs": [["ni-me-andik-a", "I-have-write"]] },
+    { "id": "u08-s11", "sw": "Dereva ameondoka?", "en": "Has the driver left?", "verbs": [["a-me-ondok-a", "he-has-leave"]] },
+    { "id": "u08-s12", "sw": "Hajaondoka bado.", "en": "He hasn't left yet.", "alt": ["Bado hajaondoka.", "Hajaondoka."], "verbs": [["ha-ja-ondok-a", "he.not-yet-leave"]] },
+    { "id": "u08-s13", "sw": "Mteja amelipa tayari.", "en": "The customer has already paid.", "alt": ["Mteja ameshalipa.", "Mteja tayari amelipa."], "verbs": [["a-me-lip-a", "he-has-pay"]] },
+    { "id": "u08-s14", "sw": "Hawajalipa bado.", "en": "They haven't paid yet.", "alt": ["Bado hawajalipa.", "Hawajalipa."], "verbs": [["hawa-ja-lip-a", "they.not-yet-pay"]] },
+    { "id": "u08-s15", "sw": "Umekula?", "en": "Have you eaten? (to one person)", "note": "A friendly thing to ask around lunchtime.", "verbs": [["u-me-kula", "you-have-eat"]] },
+    { "id": "u08-s16", "sw": "Bado sijala.", "en": "I haven't eaten yet.", "alt": ["Sijala bado.", "Sijala.", "Bado sijakula.", "Sijakula bado.", "Sijakula."], "hear": "In Nairobi you will also hear 'Bado sijakula'.", "verbs": [["si-ja-la", "I.not-yet-eat"]] },
+    { "id": "u08-s17", "sw": "Samahani, nimechelewa.", "en": "Sorry, I am late.", "verbs": [["ni-me-chelew-a", "I-have-be.late"]] },
+    { "id": "u08-s18", "sw": "Nimechoka leo.", "en": "I am tired today.", "alt": ["Leo nimechoka."], "verbs": [["ni-me-chok-a", "I-have-get.tired"]] },
+    { "id": "u08-s19", "sw": "Risiti imepotea.", "en": "The receipt is lost.", "verbs": [["i-me-pote-a", "it-has-get.lost"]] },
+    { "id": "u08-s20", "sw": "Tumeuza pasi kumi leo.", "en": "We have sold ten irons today.", "alt": ["Leo tumeuza pasi kumi."], "verbs": [["tu-me-uz-a", "we-have-sell"]] },
+    { "id": "u08-s21", "sw": "Wageni wamekuja.", "en": "The visitors have come.", "verbs": [["wa-me-kuja", "they-have-come"]] },
+    { "id": "u08-s22", "sw": "Uko tayari?", "en": "Are you ready? (to one person)", "verbs": [["u-ko", "you-be"]] },
+    { "id": "u08-s23", "sw": "Niko tayari, twende.", "en": "I am ready, let's go.", "verbs": [["ni-ko", "I-be"], ["tw-end-e", "we-go-should"]] },
+    { "id": "u08-s24", "sw": "Sijaelewa vizuri.", "en": "I haven't quite understood.", "verbs": [["si-ja-elew-a", "I.not-yet-understand"]] }
+  ],
+  "grammar": {
+    "title": "Has happened, hasn't yet",
+    "rule": "**-me-** in the middle slot means something has happened and still matters now: mzigo u**me**fika, the delivery has arrived. It also describes a state: ni**me**choka, I am tired.\n\nFor 'not yet', use the negative beginnings and **-ja-**: si**ja**maliza, ha**ja**fika. Adding **bado** makes 'not yet' clearer.\n\n**Tayari** is 'already': Amelipa tayari.\n\nThings take their own beginnings. One delivery (mzigo) **u**mefika. One fridge **i**mefika. Several fridges **zi**mefika.",
+    "tables": [
+      { "head": ["Who or what", "has arrived", "hasn't yet"], "rows": [
+        ["I", "nimefika", "sijafika"],
+        ["you", "umefika", "hujafika"],
+        ["he, she", "amefika", "hajafika"],
+        ["we", "tumefika", "hatujafika"],
+        ["you all", "mmefika", "hamjafika"],
+        ["they", "wamefika", "hawajafika"],
+        ["mzigo", "umefika", "haujafika"],
+        ["friji (one)", "imefika", "haijafika"],
+        ["friji (several)", "zimefika", "hazijafika"]
+      ] }
+    ],
+    "examples": [
+      { "id": "u08-g01", "sw": "Wamekuja, lakini hawajala.", "en": "They have come, but they haven't eaten yet." },
+      { "id": "u08-g02", "sw": "Umemaliza? Bado.", "en": "Have you finished? Not yet." },
+      { "id": "u08-g03", "sw": "Friji zimefika, lakini hatujahesabu.", "en": "The fridges have arrived, but we haven't counted yet." }
+    ],
+    "hear": "You may hear a bare 'kwisha kuja' or 'kisha kuja' for 'has come'. That is old simplified Swahili. People understand it, but the proper form is amekuja. With a beginning it is correct: 'amekwisha kuja' is the long form of 'ameshakuja', 'he has already come'."
+  },
+  "drills": [
+    { "id": "u08-x01", "type": "gap", "cue": "The delivery has arrived.", "q": "Mzigo ___.", "options": ["umefika", "amefika", "zimefika"], "answer": "umefika", "full": "Mzigo umefika.", "en": "The delivery has arrived.", "why": "Mzigo takes u-. A- is for a person." },
+    { "id": "u08-x02", "type": "change", "cue": "Say you haven't done it yet.", "q": "Nimemaliza.", "options": ["Sijamaliza.", "Simemaliza.", "Hajamaliza."], "answer": "Sijamaliza.", "full": "Sijamaliza.", "en": "I haven't finished yet.", "why": "ni- becomes si-, and -me- becomes -ja-." },
+    { "id": "u08-x03", "type": "change", "cue": "Say it hasn't happened yet.", "q": "Dereva ameondoka.", "options": ["Dereva hajaondoka.", "Dereva hameondoka.", "Dereva hawajaondoka."], "answer": "Dereva hajaondoka.", "full": "Dereva hajaondoka.", "en": "The driver hasn't left yet.", "why": "ha- + ja is 'he hasn't yet'. Hawaja- is 'they haven't yet'." },
+    { "id": "u08-x04", "type": "gap", "cue": "We haven't counted yet.", "q": "Bado ___.", "options": ["hatujahesabu", "hatumehesabu", "tumehesabu"], "answer": "hatujahesabu", "full": "Bado hatujahesabu.", "en": "We haven't counted yet.", "why": "hatu- + ja. -me- never follows a negative beginning." },
+    { "id": "u08-x05", "type": "gap", "cue": "Two fridges are damaged.", "q": "Friji mbili ___.", "options": ["zimeharibika", "imeharibika", "wameharibika"], "answer": "zimeharibika", "full": "Friji mbili zimeharibika.", "en": "Two fridges are damaged.", "why": "Several fridges take zi-. One fridge takes i-." },
+    { "id": "u08-x06", "type": "gap", "cue": "Have you all finished the work?", "q": "___ kazi?", "options": ["Mmemaliza", "Umemaliza", "Wamemaliza"], "answer": "Mmemaliza", "full": "Mmemaliza kazi?", "en": "Have you all finished the work?", "why": "m- is 'all of you': m- + me." },
+    { "id": "u08-x07", "type": "pick", "cue": "Around lunchtime, ask a friend if they have eaten.", "options": ["Umekula?", "Utakula?", "Unakula?"], "answer": "Umekula?", "full": "Umekula?", "en": "Have you eaten?", "why": "-me- is 'have'. Utakula is 'will you eat'. Unakula is 'are you eating'." },
+    { "id": "u08-x08", "type": "gap", "cue": "I haven't eaten yet.", "q": "Bado ___.", "options": ["sijala", "hajala", "nimekula"], "answer": "sijala", "full": "Bado sijala.", "en": "I haven't eaten yet.", "why": "si- is 'I not', and -ja- is 'yet'." },
+    { "id": "u08-x09", "type": "gap", "cue": "The customer has already paid.", "q": "Mteja amelipa ___.", "options": ["tayari", "bado", "lini"], "answer": "tayari", "full": "Mteja amelipa tayari.", "en": "The customer has already paid.", "why": "Tayari is 'already'. Bado is 'not yet'." },
+    { "id": "u08-x10", "type": "gap", "cue": "He hasn't arrived yet.", "q": "___ hajafika.", "options": ["Bado", "Tayari", "Jana"], "answer": "Bado", "full": "Bado hajafika.", "en": "He hasn't arrived yet.", "why": "Bado goes with -ja- for 'not yet'." },
+    { "id": "u08-x11", "type": "pick", "cue": "What does 'Nimechoka' mean?", "options": ["I am tired.", "I was not tired.", "I will be tired."], "answer": "I am tired.", "full": "Nimechoka.", "en": "I am tired.", "why": "-me- can describe how someone is now." },
+    { "id": "u08-x12", "type": "change", "cue": "Change 'he' to 'they'.", "q": "Amekuja.", "options": ["Wamekuja.", "Mmekuja.", "Tumekuja."], "answer": "Wamekuja.", "full": "Wamekuja.", "en": "They have come.", "why": "a- is one person, wa- is 'they'." },
+    { "id": "u08-x13", "type": "gap", "cue": "The receipt is lost.", "q": "Risiti ___.", "options": ["imepotea", "amepotea", "umepotea"], "answer": "imepotea", "full": "Risiti imepotea.", "en": "The receipt is lost.", "why": "One receipt takes i-, like one fridge." },
+    { "id": "u08-x14", "type": "change", "cue": "Good news: now they have paid.", "q": "Hawajalipa.", "options": ["Wamelipa.", "Hawalipi.", "Amelipa."], "answer": "Wamelipa.", "full": "Wamelipa.", "en": "They have paid.", "why": "hawa- goes back to wa-, and -ja- goes back to -me-." },
+    { "id": "u08-x15", "type": "pick", "cue": "The driver is here now. Which one is right?", "options": ["Dereva amefika.", "Dereva atafika.", "Dereva hajafika."], "answer": "Dereva amefika.", "full": "Dereva amefika.", "en": "The driver has arrived.", "why": "-me- says it has happened. Atafika is 'he will arrive'." },
+    { "id": "u08-x16", "type": "gap", "cue": "Are you ready?", "q": "Uko ___?", "options": ["tayari", "bado", "mbali"], "answer": "tayari", "full": "Uko tayari?", "en": "Are you ready?", "why": "Tayari means 'ready' as well as 'already'." },
+    { "id": "u08-x17", "type": "change", "cue": "You hear this old shortcut for 'the driver has come'. Say it properly.", "q": "Dereva kwisha kuja.", "options": ["Dereva amekuja.", "Dereva anakuja.", "Dereva atakuja."], "answer": "Dereva amekuja.", "full": "Dereva amekuja.", "en": "The driver has come.", "why": "'Has come' is a- + me + kuja." },
+    { "id": "u08-x18", "type": "gap", "cue": "The visitors haven't come yet.", "q": "Wageni ___ bado.", "options": ["hawajaja", "hajaja", "wamekuja"], "answer": "hawajaja", "full": "Wageni hawajaja bado.", "en": "The visitors haven't come yet.", "why": "hawa- + ja + ja: the first ja is 'yet', the second is from kuja. In Nairobi you will also hear 'hawajakuja'." }
+  ],
+  "missions": [
+    { "id": "u08-m1", "task": "Ask someone whether a job is done. If it isn't, ask when it will be.", "lines": [
+      { "id": "u08-m1a", "sw": "Umemaliza?", "en": "Have you finished?" },
+      { "id": "u08-m1b", "sw": "Utamaliza lini?", "en": "When will you finish?" },
+      { "id": "u08-m1c", "sw": "Kazi nzuri!", "en": "Good work!" }
+    ] },
+    { "id": "u08-m2", "task": "Around lunchtime, ask two people whether they have eaten.", "lines": [
+      { "id": "u08-m2a", "sw": "Umekula?", "en": "Have you eaten?" },
+      { "id": "u08-m2b", "sw": "Bado sijala.", "en": "I haven't eaten yet." },
+      { "id": "u08-m2c", "sw": "Twende tukale.", "en": "Let's go and eat." }
+    ] },
+    { "id": "u08-m3", "task": "Report one thing that has happened today, using -me-.", "lines": [
+      { "id": "u08-m3a", "sw": "Mzigo umefika.", "en": "The delivery has arrived." },
+      { "id": "u08-m3b", "sw": "Mteja amelipa.", "en": "The customer has paid." },
+      { "id": "u08-m3c", "sw": "Nimechoka leo.", "en": "I am tired today." }
+    ] }
+  ],
+  "rolePlay": {
+    "scene": "A storeroom in Nairobi, where a delivery of fridges has just come in.",
+    "me": "a manager checking the delivery",
+    "you": "Baraka, the storekeeper, who is still counting and has found some damaged items",
+    "extra": "Make me ask what has been done, what hasn't been done yet, and what is damaged or missing. At the end, ask me whether I have eaten."
+  }
+}

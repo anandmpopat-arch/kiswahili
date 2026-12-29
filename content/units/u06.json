@@ -1,0 +1,155 @@
+{
+  "id": "u06",
+  "stage": 1,
+  "number": 6,
+  "title": "What time is the delivery?",
+  "topic": "The Swahili clock, days and dates",
+  "canDo": [
+    "I can tell the time the Swahili way and understand it when I hear it.",
+    "I can arrange a delivery or a meeting for a day, a date and a time.",
+    "I can ask when a place opens and closes."
+  ],
+  "words": [
+    ["mzigo", "load, delivery, luggage"],
+    ["robo", "quarter"],
+    ["kasoro", "less, minus"],
+    ["kamili", "exactly, complete"],
+    ["dakika", "minute"],
+    ["mchana", "daytime, afternoon"],
+    ["kabla ya", "before"],
+    ["baada ya", "after"],
+    ["tarehe", "date"],
+    ["pokea", "receive"]
+  ],
+  "scene": {
+    "en": "You phone Hassan, who receives goods at a supermarket branch, to agree delivery times.",
+    "listenFor": "When should the first delivery come, and on which day is the second?",
+    "answer": "The first at half past ten (saa nne na nusu). The second on Friday the fifteenth (Ijumaa, tarehe kumi na tano)."
+  },
+  "speakers": {
+    "A": { "name": "Hassan", "voice": "m" },
+    "B": { "name": "You", "voice": "f" }
+  },
+  "you": "B",
+  "dialogue": [
+    { "id": "u06-d01", "who": "B", "sw": "Habari yako, Hassan? Mnafungua saa ngapi kesho?", "en": "How are you, Hassan? What time do you open tomorrow?", "verbs": [["m-na-fungu-a", "you.all-now-open"]] },
+    { "id": "u06-d02", "who": "A", "sw": "Nzuri, asante. Tunafungua saa mbili asubuhi.", "en": "Fine, thank you. We open at eight in the morning.", "note": "Saa mbili is 'hour two'. Seven o'clock is hour one, so hour two is eight o'clock.", "verbs": [["tu-na-fungu-a", "we-now-open"]] },
+    { "id": "u06-d03", "who": "B", "sw": "Naweza kuleta mzigo saa mbili na nusu?", "en": "Can I bring the delivery at half past eight?", "verbs": [["na-wez-a", "I.now-can"], ["ku-let-a", "to-bring"]] },
+    { "id": "u06-d04", "who": "A", "sw": "Hapana, saa hiyo tuna kazi nyingi. Njoo baada ya saa nne.", "en": "No, we are very busy at that time. Come after ten.", "verbs": [["tu-na", "we-have"]] },
+    { "id": "u06-d05", "who": "B", "sw": "Saa nne na nusu ni sawa?", "en": "Is half past ten all right?" },
+    { "id": "u06-d06", "who": "A", "sw": "Ndiyo, lakini njoo kabla ya saa sita.", "en": "Yes, but come before twelve." },
+    { "id": "u06-d07", "who": "B", "sw": "Sawa. Na mzigo wa pili, Alhamisi?", "en": "OK. And the second delivery, on Thursday?" },
+    { "id": "u06-d08", "who": "A", "sw": "Alhamisi hatupokei mzigo. Lete Ijumaa.", "en": "On Thursday we don't receive deliveries. Bring it on Friday.", "verbs": [["hatu-poke-i", "we.not-receive"]] },
+    { "id": "u06-d09", "who": "B", "sw": "Ijumaa ni tarehe ngapi?", "en": "What date is Friday?" },
+    { "id": "u06-d10", "who": "A", "sw": "Ni tarehe kumi na tano.", "en": "It is the fifteenth." },
+    { "id": "u06-d11", "who": "B", "sw": "Vizuri. Ijumaa, saa tatu na robo asubuhi.", "en": "Good. Friday, at quarter past nine in the morning." },
+    { "id": "u06-d12", "who": "A", "sw": "Sawa kabisa. Karibu.", "en": "That's perfect. You are welcome." }
+  ],
+  "sentences": [
+    { "id": "u06-s01", "sw": "Sasa ni saa ngapi?", "en": "What time is it now?", "alt": ["Ni saa ngapi sasa?", "Saa ngapi sasa?"] },
+    { "id": "u06-s02", "sw": "Ni saa mbili asubuhi.", "en": "It is eight in the morning." },
+    { "id": "u06-s03", "sw": "Ni saa sita mchana.", "en": "It is twelve noon." },
+    { "id": "u06-s04", "sw": "Ni saa moja na nusu usiku.", "en": "It is half past seven at night.", "alt": ["Ni saa moja na nusu jioni."] },
+    { "id": "u06-s05", "sw": "Ni saa nne na robo.", "en": "It is quarter past ten." },
+    { "id": "u06-s06", "sw": "Ni saa tisa kasoro robo.", "en": "It is quarter to three.", "note": "Literally 'hour nine less a quarter'.", "alt": ["Ni saa tisa kasorobo."] },
+    { "id": "u06-s07", "sw": "Mnafungua saa ngapi?", "en": "What time do you open? (to the staff)", "verbs": [["m-na-fungu-a", "you.all-now-open"]] },
+    { "id": "u06-s08", "sw": "Tunafunga saa kumi na mbili jioni.", "en": "We close at six in the evening.", "verbs": [["tu-na-fung-a", "we-now-close"]] },
+    { "id": "u06-s09", "sw": "Mkutano unaanza saa tatu na nusu.", "en": "The meeting starts at half past nine.", "verbs": [["u-na-anz-a", "it-now-start"]] },
+    { "id": "u06-s10", "sw": "Naweza kuleta mzigo saa nne?", "en": "Can I bring the delivery at ten?", "alt": ["Ninaweza kuleta mzigo saa nne?"], "verbs": [["na-wez-a", "I.now-can"], ["ku-let-a", "to-bring"]] },
+    { "id": "u06-s11", "sw": "Njoo kabla ya saa sita.", "en": "Come before twelve. (to one person)" },
+    { "id": "u06-s12", "sw": "Nina nafasi baada ya saa nane.", "en": "I have time after two o'clock.", "note": "Nafasi is room, time or a chance. Here: free time.", "alt": ["Nina muda baada ya saa nane.", "Nina wakati baada ya saa nane."], "verbs": [["ni-na", "I-have"]] },
+    { "id": "u06-s13", "sw": "Lete mzigo saa nne kamili.", "en": "Bring the delivery at ten o'clock exactly. (to one person)", "alt": ["Leta mzigo saa nne kamili."] },
+    { "id": "u06-s14", "sw": "Leo ni siku gani?", "en": "What day is it today?", "alt": ["Ni siku gani leo?"] },
+    { "id": "u06-s15", "sw": "Leo ni Jumatatu.", "en": "Today is Monday." },
+    { "id": "u06-s16", "sw": "Leo ni tarehe ngapi?", "en": "What is the date today?", "alt": ["Ni tarehe ngapi leo?"] },
+    { "id": "u06-s17", "sw": "Ni tarehe kumi na tano Machi.", "en": "It is the fifteenth of March.", "alt": ["Ni tarehe kumi na tano mwezi wa tatu.", "Ni tarehe kumi na tano mwezi wa Machi."], "hear": "You will also hear months by number: 'mwezi wa tatu', month three, for March." },
+    { "id": "u06-s18", "sw": "Tunapokea mzigo Jumanne na Ijumaa.", "en": "We receive deliveries on Tuesday and Friday.", "alt": ["Tunapokea mizigo Jumanne na Ijumaa."], "verbs": [["tu-na-poke-a", "we-now-receive"]] },
+    { "id": "u06-s19", "sw": "Hatufanyi kazi Jumapili.", "en": "We don't work on Sunday.", "verbs": [["hatu-fany-i kazi", "we.not-do work"]] },
+    { "id": "u06-s20", "sw": "Treni inaondoka saa ngapi?", "en": "What time does the train leave?", "verbs": [["i-na-ondok-a", "it-now-leave"]] },
+    { "id": "u06-s21", "sw": "Nisubiri dakika kumi.", "en": "Wait ten minutes for me. (to one person)", "alt": ["Ningoje dakika kumi.", "Ningojee dakika kumi."], "verbs": [["ni-subiri", "me-wait.for"]] },
+    { "id": "u06-s22", "sw": "Benki inafunga saa kumi jioni.", "en": "The bank closes at 4:00 pm.", "alt": ["Benki inafungwa saa kumi jioni."], "verbs": [["i-na-fung-a", "it-now-close"]] },
+    { "id": "u06-s23", "sw": "Ninaanza kazi saa mbili kila siku.", "en": "I start work at eight every day.", "alt": ["Naanza kazi saa mbili kila siku."], "verbs": [["ni-na-anz-a", "I-now-start"]] },
+    { "id": "u06-s24", "sw": "Tutaonana Alhamisi asubuhi.", "en": "See you on Thursday morning.", "alt": ["Tuonane Alhamisi asubuhi."], "verbs": [["tu-ta-on-an-a", "we-will-see-each.other"]] }
+  ],
+  "grammar": {
+    "title": "The Swahili clock",
+    "rule": "The Swahili day starts at sunrise, so counting starts at seven in the morning: **saa moja** (hour one) is 7:00. The quick way is to add or take away six. Saa **mbili** (2) is 8 o'clock. Saa **nne** (4) is 10 o'clock.\n\nThe same hours come round again at night, so say which part of the day: **asubuhi** (morning), **mchana** (midday and afternoon), **jioni** (late afternoon and evening) or **usiku** (night).\n\n**Na nusu** is half past. **Na robo** is quarter past. **Kasoro robo** is quarter to.\n\nFor a date, say **tarehe** and the number.",
+    "tables": [
+      { "head": ["Clock", "Swahili"], "rows": [
+        ["7:00 am", "saa moja asubuhi"],
+        ["8:00 am", "saa mbili asubuhi"],
+        ["9:30 am", "saa tatu na nusu asubuhi"],
+        ["10:15 am", "saa nne na robo asubuhi"],
+        ["12:00 noon", "saa sita mchana"],
+        ["1:00 pm", "saa saba mchana"],
+        ["2:45 pm", "saa tisa kasoro robo mchana"],
+        ["4:00 pm", "saa kumi jioni"],
+        ["6:00 pm", "saa kumi na mbili jioni"],
+        ["7:00 pm", "saa moja usiku"],
+        ["10:00 pm", "saa nne usiku"]
+      ] },
+      { "caption": "Days: Saturday is day one", "head": ["Day", "Swahili"], "rows": [
+        ["Saturday", "Jumamosi"],
+        ["Sunday", "Jumapili"],
+        ["Monday", "Jumatatu"],
+        ["Tuesday", "Jumanne"],
+        ["Wednesday", "Jumatano"],
+        ["Thursday", "Alhamisi"],
+        ["Friday", "Ijumaa"]
+      ] },
+      { "caption": "Months", "head": ["Months", "Swahili"], "rows": [
+        ["Jan, Feb, Mar", "Januari, Februari, Machi"],
+        ["Apr, May, Jun", "Aprili, Mei, Juni"],
+        ["Jul, Aug, Sep", "Julai, Agosti, Septemba"],
+        ["Oct, Nov, Dec", "Oktoba, Novemba, Desemba"]
+      ] }
+    ],
+    "examples": [
+      { "id": "u06-g01", "sw": "Tunaanza kazi saa mbili asubuhi.", "en": "We start work at eight in the morning." },
+      { "id": "u06-g02", "sw": "Tunafunga saa kumi na moja jioni.", "en": "We close at five in the evening." },
+      { "id": "u06-g03", "sw": "Leo ni Jumatano, tarehe mbili.", "en": "Today is Wednesday the second." }
+    ],
+    "hear": "Many people in Nairobi mix in English times. When a time really matters, check it: 'Saa mbili, yaani eight o'clock?' Yaani is 'that is'."
+  },
+  "drills": [
+    { "id": "u06-x01", "type": "pick", "cue": "What time is 'saa mbili asubuhi'?", "options": ["8:00 am", "2:00 am", "7:00 am"], "answer": "8:00 am", "full": "Saa mbili asubuhi.", "en": "8:00 am", "why": "2 + 6 = 8." },
+    { "id": "u06-x02", "type": "pick", "cue": "What time is 'saa tatu na nusu asubuhi'?", "options": ["9:30 am", "3:30 am", "8:30 am"], "answer": "9:30 am", "full": "Saa tatu na nusu asubuhi.", "en": "9:30 am", "why": "3 + 6 = 9, and na nusu is half past." },
+    { "id": "u06-x03", "type": "pick", "cue": "How do you say 10:00 am?", "options": ["Saa nne asubuhi.", "Saa kumi asubuhi.", "Saa tatu asubuhi."], "answer": "Saa nne asubuhi.", "full": "Saa nne asubuhi.", "en": "10:00 am", "why": "10 - 6 = 4, and four is nne." },
+    { "id": "u06-x04", "type": "pick", "cue": "How do you say 4:00 pm?", "options": ["Saa kumi jioni.", "Saa nne jioni.", "Saa tisa jioni."], "answer": "Saa kumi jioni.", "full": "Saa kumi jioni.", "en": "4:00 pm", "why": "4 + 6 = 10, and ten is kumi." },
+    { "id": "u06-x05", "type": "pick", "cue": "What time is 'saa sita usiku'?", "options": ["Midnight", "6:00 pm", "Noon"], "answer": "Midnight", "full": "Saa sita usiku.", "en": "midnight", "why": "6 + 6 = 12, and usiku is night. Noon is saa sita mchana." },
+    { "id": "u06-x06", "type": "pick", "cue": "How do you say 7:15 pm?", "options": ["Saa moja na robo usiku.", "Saa saba na robo usiku.", "Saa moja kasoro robo usiku."], "answer": "Saa moja na robo usiku.", "full": "Saa moja na robo usiku.", "en": "7:15 pm", "why": "Seven is saa moja. Na robo is quarter past; kasoro robo is quarter to." },
+    { "id": "u06-x07", "type": "pick", "cue": "What time is 'saa tisa kasoro robo mchana'?", "options": ["2:45 pm", "3:15 pm", "8:45 am"], "answer": "2:45 pm", "full": "Saa tisa kasoro robo mchana.", "en": "2:45 pm", "why": "Saa tisa is three o'clock, less a quarter of an hour." },
+    { "id": "u06-x08", "type": "gap", "cue": "The meeting starts at 11:30.", "q": "Mkutano unaanza saa tano na ___.", "options": ["nusu", "robo", "kasoro"], "answer": "nusu", "full": "Mkutano unaanza saa tano na nusu.", "en": "The meeting starts at half past eleven.", "why": "Na nusu is half past. Na robo is quarter past." },
+    { "id": "u06-x09", "type": "gap", "cue": "It is 5:45 pm.", "q": "Ni saa kumi na mbili ___ robo.", "options": ["kasoro", "na", "kamili"], "answer": "kasoro", "full": "Ni saa kumi na mbili kasoro robo.", "en": "It is quarter to six.", "why": "Six o'clock less a quarter. Na robo would be 6:15." },
+    { "id": "u06-x10", "type": "gap", "cue": "Come before noon.", "q": "Njoo ___ saa sita.", "options": ["kabla ya", "baada ya", "mbele ya"], "answer": "kabla ya", "full": "Njoo kabla ya saa sita.", "en": "Come before twelve.", "why": "Kabla ya is before, baada ya is after. Mbele ya is 'in front of' a place." },
+    { "id": "u06-x11", "type": "pick", "cue": "Which day comes straight after Jumanne?", "options": ["Jumatano", "Jumatatu", "Alhamisi"], "answer": "Jumatano", "full": "Jumatano.", "en": "Wednesday", "why": "Jumanne is Tuesday (nne, four). Jumatano is Wednesday (tano, five)." },
+    { "id": "u06-x12", "type": "pick", "cue": "Which day is Friday?", "options": ["Ijumaa", "Jumamosi", "Jumapili"], "answer": "Ijumaa", "full": "Ijumaa.", "en": "Friday", "why": "Jumamosi is Saturday and Jumapili is Sunday." },
+    { "id": "u06-x13", "type": "pick", "cue": "Someone says 'Alhamisi'. Which day is it?", "options": ["Thursday", "Wednesday", "Tuesday"], "answer": "Thursday", "full": "Alhamisi.", "en": "Thursday", "why": "Alhamisi comes between Jumatano and Ijumaa." },
+    { "id": "u06-x14", "type": "gap", "cue": "What is the date today?", "q": "Leo ni ___ ngapi?", "options": ["tarehe", "saa", "bei"], "answer": "tarehe", "full": "Leo ni tarehe ngapi?", "en": "What is the date today?", "why": "Tarehe is the date. Saa is the hour." },
+    { "id": "u06-x15", "type": "change", "cue": "Say it one hour later.", "q": "Ni saa mbili.", "options": ["Ni saa tatu.", "Ni saa moja.", "Ni saa nane."], "answer": "Ni saa tatu.", "full": "Ni saa tatu.", "en": "It is nine o'clock.", "why": "After saa mbili (8:00) comes saa tatu (9:00)." },
+    { "id": "u06-x16", "type": "change", "cue": "Change 8:00 am to 8:00 pm.", "q": "Saa mbili asubuhi.", "options": ["Saa mbili usiku.", "Saa nane usiku.", "Saa mbili mchana."], "answer": "Saa mbili usiku.", "full": "Saa mbili usiku.", "en": "8:00 pm", "why": "The hour stays the same. Only the part of the day changes." },
+    { "id": "u06-x17", "type": "pick", "cue": "How do you say 1:00 pm?", "options": ["Saa saba mchana.", "Saa moja mchana.", "Saa sita mchana."], "answer": "Saa saba mchana.", "full": "Saa saba mchana.", "en": "1:00 pm", "why": "1 + 6 = 7, and seven is saba." },
+    { "id": "u06-x18", "type": "pick", "cue": "You agree to meet at 'saa kumi na moja jioni'. When do you turn up?", "options": ["5:00 pm", "11:00 pm", "6:00 pm"], "answer": "5:00 pm", "full": "Saa kumi na moja jioni.", "en": "5:00 pm", "why": "11 - 6 = 5, and jioni is the late afternoon." }
+  ],
+  "missions": [
+    { "id": "u06-m1", "task": "Ask someone the time in Swahili, work out the answer, and say it back to them.", "lines": [
+      { "id": "u06-m1a", "sw": "Samahani, sasa ni saa ngapi?", "en": "Excuse me, what time is it now?" },
+      { "id": "u06-m1b", "sw": "Ni saa nne na nusu?", "en": "Is it half past ten?" }
+    ] },
+    { "id": "u06-m2", "task": "Arrange one call, meeting or delivery using the Swahili clock. Repeat the time in English at the end, to be safe.", "lines": [
+      { "id": "u06-m2a", "sw": "Njoo saa nane mchana.", "en": "Come at two in the afternoon." },
+      { "id": "u06-m2b", "sw": "Naweza kuja saa ngapi?", "en": "What time can I come?" },
+      { "id": "u06-m2c", "sw": "Nina nafasi baada ya saa nane.", "en": "I have time after two o'clock." }
+    ] },
+    { "id": "u06-m3", "task": "Tell someone today's day and date in Swahili, or ask them for it.", "lines": [
+      { "id": "u06-m3a", "sw": "Leo ni siku gani?", "en": "What day is it today?" },
+      { "id": "u06-m3b", "sw": "Leo ni tarehe ngapi?", "en": "What is the date today?" }
+    ] }
+  ],
+  "rolePlay": {
+    "scene": "A phone call to the goods-receiving desk of a supermarket branch in Nairobi.",
+    "me": "a supplier arranging two deliveries",
+    "you": "Hassan, who receives goods at the branch and has a full diary",
+    "extra": "Refuse the first time I suggest. Always give times with the Swahili clock and ask me to confirm the day and the date. If I get a time wrong, tell me what it is in English."
+  }
+}

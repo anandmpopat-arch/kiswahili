@@ -1,0 +1,148 @@
+{
+  "id": "u03",
+  "stage": 1,
+  "number": 3,
+  "title": "A customer in the showroom",
+  "topic": "Having, being and prices",
+  "canDo": [
+    "I can welcome a customer and ask what they are looking for.",
+    "I can say a price in full, and say whether something is cheap or expensive.",
+    "I can say what we have, what we don't have, and what the warranty is."
+  ],
+  "words": [
+    ["friji", "fridge"],
+    ["pasi", "iron (for clothes)"],
+    ["dhamana", "warranty, guarantee"],
+    ["ghali", "expensive"],
+    ["rahisi", "cheap; easy"],
+    ["bure", "free of charge"],
+    ["usafiri", "transport, delivery"],
+    ["risiti", "receipt"],
+    ["mwaka, miaka", "year, years"],
+    ["mia, elfu", "hundred, thousand"]
+  ],
+  "scene": {
+    "en": "A customer walks into the showroom looking for a small fridge. You show her one and agree a price.",
+    "listenFor": "What price do they agree on, and what is free?",
+    "answer": "Thirty-two thousand shillings (elfu thelathini na mbili). Delivery is free (usafiri ni bure)."
+  },
+  "speakers": {
+    "A": { "name": "Mama Njeri", "voice": "f" },
+    "B": { "name": "You", "voice": "m" }
+  },
+  "you": "B",
+  "dialogue": [
+    { "id": "u03-d01", "who": "B", "sw": "Karibu dukani, mama. Unatafuta nini?", "en": "Welcome to the shop, madam. What are you looking for?", "note": "Mama is a polite way to address a woman who is a customer or older than you.", "check": "Would a woman customer in her thirties be happy to be called 'mama', or is 'madam' safer in a showroom?", "verbs": [["u-na-tafut-a", "you-now-look.for"]] },
+    { "id": "u03-d02", "who": "A", "sw": "Ninatafuta friji. Mna friji ndogo?", "en": "I am looking for a fridge. Do you have small fridges?", "verbs": [["m-na", "you.all-have"]] },
+    { "id": "u03-d03", "who": "B", "sw": "Ndiyo, tuna friji nyingi. Hii ni ndogo na ni nzuri.", "en": "Yes, we have many fridges. This one is small and it is good.", "verbs": [["tu-na", "we-have"]] },
+    { "id": "u03-d04", "who": "A", "sw": "Hii ni bei gani?", "en": "How much is this one?" },
+    { "id": "u03-d05", "who": "B", "sw": "Ni shilingi elfu thelathini na tano.", "en": "It is thirty-five thousand shillings." },
+    { "id": "u03-d06", "who": "A", "sw": "Hiyo ni ghali sana. Sina pesa nyingi.", "en": "That is very expensive. I don't have much money.", "verbs": [["si-na", "I.not-have"]] },
+    { "id": "u03-d07", "who": "B", "sw": "Si ghali, mama. Ina dhamana ya miaka miwili.", "en": "It is not expensive, madam. It has a two-year warranty.", "verbs": [["i-na", "it-has"]] },
+    { "id": "u03-d08", "who": "A", "sw": "Nina elfu thelathini tu.", "en": "I only have thirty thousand.", "verbs": [["ni-na", "I-have"]] },
+    { "id": "u03-d09", "who": "B", "sw": "Sawa, elfu thelathini na mbili. Usafiri ni bure.", "en": "All right, thirty-two thousand. Delivery is free." },
+    { "id": "u03-d10", "who": "A", "sw": "Haya, sawa. Ninataka friji hii.", "en": "All right then. I want this fridge.", "verbs": [["ni-na-tak-a", "I-now-want"]] },
+    { "id": "u03-d11", "who": "B", "sw": "Asante sana, mama. Hii ni risiti yako.", "en": "Thank you very much, madam. This is your receipt." }
+  ],
+  "sentences": [
+    { "id": "u03-s01", "sw": "Karibu dukani. Unatafuta nini?", "en": "Welcome to the shop. What are you looking for? (to one person)", "verbs": [["u-na-tafut-a", "you-now-look.for"]] },
+    { "id": "u03-s02", "sw": "Mna friji ndogo?", "en": "Do you have small fridges? (to the shop staff)", "hear": "In Nairobi: 'Mko na friji ndogo?'", "verbs": [["m-na", "you.all-have"]] },
+    { "id": "u03-s03", "sw": "Ndiyo, tuna friji nyingi.", "en": "Yes, we have many fridges.", "alt": ["Ndio, tuna friji nyingi."], "verbs": [["tu-na", "we-have"]] },
+    { "id": "u03-s04", "sw": "Hii ni bei gani?", "en": "How much is this?", "alt": ["Hii ni pesa ngapi?", "Hii ni shilingi ngapi?", "Hii ni ngapi?"] },
+    { "id": "u03-s05", "sw": "Ni shilingi elfu thelathini na tano.", "en": "It is thirty-five thousand shillings." },
+    { "id": "u03-s06", "sw": "Hiyo ni ghali sana.", "en": "That is very expensive." },
+    { "id": "u03-s07", "sw": "Hii si ghali.", "en": "This is not expensive.", "hear": "In Nairobi you will often hear 'Hii sio ghali'. Si is the standard form." },
+    { "id": "u03-s08", "sw": "Sina pesa nyingi leo.", "en": "I don't have much money today.", "alt": ["Leo sina pesa nyingi."], "verbs": [["si-na", "I.not-have"]] },
+    { "id": "u03-s09", "sw": "Nina shilingi elfu mbili tu.", "en": "I only have two thousand shillings.", "note": "The thousand comes first: elfu mbili, thousand two.", "verbs": [["ni-na", "I-have"]] },
+    { "id": "u03-s10", "sw": "Una pesa ngapi?", "en": "How much money do you have? (to one person)", "verbs": [["u-na", "you-have"]] },
+    { "id": "u03-s11", "sw": "Ina dhamana ya mwaka mmoja.", "en": "It has a one-year warranty.", "hear": "Many shops simply say 'warranty'.", "verbs": [["i-na", "it-has"]] },
+    { "id": "u03-s12", "sw": "Ina dhamana ya miaka miwili.", "en": "It has a two-year warranty.", "note": "Mwaka mmoja, miaka miwili: the number changes to match 'year' and 'years'.", "verbs": [["i-na", "it-has"]] },
+    { "id": "u03-s13", "sw": "Usafiri ni bure.", "en": "Delivery is free." },
+    { "id": "u03-s14", "sw": "Hii ni risiti yako.", "en": "This is your receipt." },
+    { "id": "u03-s15", "sw": "Samahani, hatuna pasi leo.", "en": "Sorry, we don't have irons today.", "alt": ["Samahani, leo hatuna pasi."], "verbs": [["hatu-na", "we.not-have"]] },
+    { "id": "u03-s16", "sw": "Una risiti?", "en": "Do you have a receipt? (to one person)", "verbs": [["u-na", "you-have"]] },
+    { "id": "u03-s17", "sw": "Mteja hana risiti.", "en": "The customer does not have a receipt.", "verbs": [["ha-na", "he.not-have"]] },
+    { "id": "u03-s18", "sw": "Mimi ni meneja hapa.", "en": "I am the manager here." },
+    { "id": "u03-s19", "sw": "Yeye si dereva.", "en": "He is not a driver." },
+    { "id": "u03-s20", "sw": "Pasi hii ni rahisi.", "en": "This iron is cheap.", "note": "Rahisi means both 'cheap' and 'easy'.", "alt": ["Hii pasi ni rahisi.", "Pasi hii ni ya bei rahisi."] },
+    { "id": "u03-s21", "sw": "Bei ni elfu tano mia tano.", "en": "The price is five thousand five hundred.", "alt": ["Bei ni elfu tano na mia tano."] },
+    { "id": "u03-s22", "sw": "Nina swali moja.", "en": "I have one question.", "hear": "You will hear 'Niko na swali'. The standard form is nina.", "verbs": [["ni-na", "I-have"]] },
+    { "id": "u03-s23", "sw": "Wana watoto wawili.", "en": "They have two children.", "note": "Mbili becomes wawili when you count people.", "verbs": [["wa-na", "they-have"]] },
+    { "id": "u03-s24", "sw": "Una kazi nyingi leo?", "en": "Do you have a lot of work today? (to one person)", "alt": ["Leo una kazi nyingi?"], "verbs": [["u-na", "you-have"]] }
+  ],
+  "grammar": {
+    "title": "To be and to have",
+    "rule": "**Ni** means am, is or are. It never changes: Mimi **ni** meneja. Hii **ni** friji. For 'not', use **si**: Hii **si** ghali.\n\n'To have' is the person plus **-na**: **ni**na, **u**na, **a**na, **tu**na, **m**na, **wa**na. For a thing like a fridge, say **ina**: Ina dhamana.\n\nFor 'not have', use the six negative beginnings you know: **si**na, **hu**na, **ha**na, **hatu**na, **ham**na, **hawa**na. For a thing: **hai**na.",
+    "tables": [
+      { "head": ["Who", "have", "don't have"], "rows": [
+        ["I", "nina", "sina"],
+        ["you", "una", "huna"],
+        ["he, she", "ana", "hana"],
+        ["we", "tuna", "hatuna"],
+        ["you all", "mna", "hamna"],
+        ["they", "wana", "hawana"],
+        ["it (friji, pasi)", "ina", "haina"]
+      ] },
+      { "caption": "Numbers for prices", "head": ["Number", "Swahili"], "rows": [
+        ["1 to 5", "moja, mbili, tatu, nne, tano"],
+        ["6 to 10", "sita, saba, nane, tisa, kumi"],
+        ["11, 12", "kumi na moja, kumi na mbili"],
+        ["20, 30, 40", "ishirini, thelathini, arobaini"],
+        ["50, 60, 70", "hamsini, sitini, sabini"],
+        ["80, 90", "themanini, tisini"],
+        ["100, 200", "mia moja, mia mbili"],
+        ["1,000", "elfu moja"],
+        ["2,500", "elfu mbili mia tano"],
+        ["100,000", "laki moja"]
+      ] }
+    ],
+    "examples": [
+      { "id": "u03-g01", "sw": "Friji hii ina dhamana.", "en": "This fridge has a warranty." },
+      { "id": "u03-g02", "sw": "Hana gari, lakini ana pikipiki.", "en": "He doesn't have a car, but he has a motorbike." },
+      { "id": "u03-g03", "sw": "Sisi ni wafanyakazi, si wateja.", "en": "We are staff, not customers." }
+    ],
+    "hear": "All over Nairobi you will hear 'niko na', 'uko na', 'ako na' for 'have'. Understand it, but say nina, una, ana."
+  },
+  "drills": [
+    { "id": "u03-x01", "type": "gap", "cue": "I have one question.", "q": "___ swali moja.", "options": ["Nina", "Ni", "Una"], "answer": "Nina", "full": "Nina swali moja.", "en": "I have one question.", "why": "ni- + na is 'I have'. Ni alone is 'is'." },
+    { "id": "u03-x02", "type": "gap", "cue": "We don't have irons today.", "q": "___ pasi leo.", "options": ["Hatuna", "Sina", "Hawana"], "answer": "Hatuna", "full": "Hatuna pasi leo.", "en": "We don't have irons today.", "why": "hatu- is 'we not'." },
+    { "id": "u03-x03", "type": "change", "cue": "Make it negative.", "q": "Nina pesa.", "options": ["Sina pesa.", "Si pesa.", "Sinina pesa."], "answer": "Sina pesa.", "full": "Sina pesa.", "en": "I don't have money.", "why": "si- replaces ni-: nina, sina." },
+    { "id": "u03-x04", "type": "change", "cue": "Make it negative.", "q": "Hii ni ghali.", "options": ["Hii si ghali.", "Hii haina ghali.", "Hii sina ghali."], "answer": "Hii si ghali.", "full": "Hii si ghali.", "en": "This is not expensive.", "why": "The opposite of ni is si." },
+    { "id": "u03-x05", "type": "gap", "cue": "Otieno has a car.", "q": "Otieno ___ gari.", "options": ["ana", "ni", "una"], "answer": "ana", "full": "Otieno ana gari.", "en": "Otieno has a car.", "why": "a- + na is 'he has'. Ni would say that Otieno is a car." },
+    { "id": "u03-x06", "type": "gap", "cue": "This fridge has a warranty.", "q": "Friji hii ___ dhamana.", "options": ["ina", "ana", "ni"], "answer": "ina", "full": "Friji hii ina dhamana.", "en": "This fridge has a warranty.", "why": "A fridge is a thing, so i- + na. Ana is for people." },
+    { "id": "u03-x07", "type": "change", "cue": "Make it negative.", "q": "Ana risiti.", "options": ["Hana risiti.", "Huna risiti.", "Si risiti."], "answer": "Hana risiti.", "full": "Hana risiti.", "en": "She doesn't have a receipt.", "why": "ha- is 'he or she not'." },
+    { "id": "u03-x08", "type": "pick", "cue": "Say the price: 5,500 shillings.", "options": ["Shilingi elfu tano mia tano.", "Shilingi mia tano elfu tano.", "Shilingi tano elfu tano mia."], "answer": "Shilingi elfu tano mia tano.", "full": "Shilingi elfu tano mia tano.", "en": "5,500 shillings", "why": "Biggest part first, and the word elfu or mia comes before its number." },
+    { "id": "u03-x09", "type": "pick", "cue": "Which price is 'elfu ishirini na nane'?", "options": ["28,000", "20,800", "8,020"], "answer": "28,000", "full": "Elfu ishirini na nane.", "en": "28,000", "why": "Elfu (thousand) + ishirini na nane (28)." },
+    { "id": "u03-x10", "type": "pick", "cue": "How much is 'mia mbili hamsini'?", "options": ["250", "2,050", "150"], "answer": "250", "full": "Mia mbili hamsini.", "en": "250", "why": "Mia mbili is 200 and hamsini is 50." },
+    { "id": "u03-x11", "type": "gap", "cue": "I am the manager here.", "q": "Mimi ___ meneja hapa.", "options": ["ni", "nina", "si"], "answer": "ni", "full": "Mimi ni meneja hapa.", "en": "I am the manager here.", "why": "Use ni for what someone is. Nina would mean 'I have'." },
+    { "id": "u03-x12", "type": "change", "cue": "Change 'he' to 'they'.", "q": "Ana watoto wawili.", "options": ["Wana watoto wawili.", "Mna watoto wawili.", "Tuna watoto wawili."], "answer": "Wana watoto wawili.", "full": "Wana watoto wawili.", "en": "They have two children.", "why": "wa- is 'they'." },
+    { "id": "u03-x13", "type": "gap", "cue": "You ask the shop staff: do you have small fridges?", "q": "___ friji ndogo?", "options": ["Mna", "Tuna", "Ana"], "answer": "Mna", "full": "Mna friji ndogo?", "en": "Do you have small fridges?", "why": "m- is 'all of you': the whole shop." },
+    { "id": "u03-x14", "type": "change", "cue": "Make it negative.", "q": "Wana risiti.", "options": ["Hawana risiti.", "Hana risiti.", "Hatuna risiti."], "answer": "Hawana risiti.", "full": "Hawana risiti.", "en": "They don't have a receipt.", "why": "hawa- is 'they not'." },
+    { "id": "u03-x15", "type": "gap", "cue": "I am not a customer.", "q": "Mimi ___ mteja.", "options": ["si", "sina", "ni"], "answer": "si", "full": "Mimi si mteja.", "en": "I am not a customer.", "why": "Si is 'am not'. Sina is 'I don't have'." },
+    { "id": "u03-x16", "type": "pick", "cue": "A customer asks the price. It is thirty thousand.", "options": ["Ni elfu thelathini.", "Nina elfu thelathini.", "Si elfu thelathini."], "answer": "Ni elfu thelathini.", "full": "Ni elfu thelathini.", "en": "It is thirty thousand.", "why": "Ni is 'it is'. Nina would mean 'I have thirty thousand'." },
+    { "id": "u03-x17", "type": "change", "cue": "You hear this in Nairobi. Say it in standard Swahili.", "q": "Niko na swali.", "options": ["Nina swali.", "Ni swali.", "Una swali."], "answer": "Nina swali.", "full": "Nina swali.", "en": "I have a question.", "why": "Niko na becomes nina." },
+    { "id": "u03-x18", "type": "gap", "cue": "This iron doesn't have a warranty.", "q": "Pasi hii ___ dhamana.", "options": ["haina", "hana", "si"], "answer": "haina", "full": "Pasi hii haina dhamana.", "en": "This iron doesn't have a warranty.", "why": "An iron is a thing: ina, haina. Hana is for people." }
+  ],
+  "missions": [
+    { "id": "u03-m1", "task": "Ask the price of two things in Swahili today, and say whether each is expensive.", "lines": [
+      { "id": "u03-m1a", "sw": "Hii ni bei gani?", "en": "How much is this?" },
+      { "id": "u03-m1b", "sw": "Hiyo ni ghali.", "en": "That is expensive." },
+      { "id": "u03-m1c", "sw": "Hiyo si ghali.", "en": "That is not expensive." }
+    ] },
+    { "id": "u03-m2", "task": "Say one real price out loud in full Swahili words, to a colleague or a customer.", "lines": [
+      { "id": "u03-m2a", "sw": "Ni shilingi mia nane.", "en": "It is eight hundred shillings." },
+      { "id": "u03-m2b", "sw": "Ni shilingi elfu tano mia tano.", "en": "It is five thousand five hundred shillings." }
+    ] },
+    { "id": "u03-m3", "task": "Start a conversation with a question that uses 'una'.", "lines": [
+      { "id": "u03-m3a", "sw": "Una kazi nyingi leo?", "en": "Do you have a lot of work today?" },
+      { "id": "u03-m3b", "sw": "Una watoto wangapi?", "en": "How many children do you have?" },
+      { "id": "u03-m3c", "sw": "Nina swali moja.", "en": "I have one question." }
+    ] }
+  ],
+  "rolePlay": {
+    "scene": "A household appliance showroom in Nairobi.",
+    "me": "the person serving in the showroom",
+    "you": "Mama Njeri, a careful customer who wants a small fridge and thinks everything is expensive",
+    "extra": "Ask about the price, the warranty and delivery, and bargain once or twice. Say all prices in Swahili words."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Kiswahili",
+  "stages": [
+    { "number": 1, "title": "Foundations" }
+  ],
+  "units": [
+    { "id": "u01", "stage": 1, "number": 1, "title": "Good morning at the gate", "topic": "Greetings and respect" },
+    { "id": "u02", "stage": 1, "number": 2, "title": "What are you working on?", "topic": "Small talk with staff" },
+    { "id": "u03", "stage": 1, "number": 3, "title": "A customer in the showroom", "topic": "Having, being and prices" },
+    { "id": "u04", "stage": 1, "number": 4, "title": "Where is the driver?", "topic": "Where things are, and directions" },
+    { "id": "u05", "stage": 1, "number": 5, "title": "Loading the lorry", "topic": "Requests and instructions" },
+    { "id": "u06", "stage": 1, "number": 6, "title": "What time is the delivery?", "topic": "The Swahili clock, days and dates" },
+    { "id": "u07", "stage": 1, "number": 7, "title": "Yesterday and tomorrow", "topic": "Weekend news and plans" },
+    { "id": "u08", "stage": 1, "number": 8, "title": "Checking the stock", "topic": "Done, already, not yet" }
+  ]
+}

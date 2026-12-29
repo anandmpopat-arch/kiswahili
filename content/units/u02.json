@@ -1,0 +1,135 @@
+{
+  "id": "u02",
+  "stage": 1,
+  "number": 2,
+  "title": "What are you working on?",
+  "topic": "Small talk with staff",
+  "canDo": [
+    "I can ask what someone is doing and say what I am doing.",
+    "I can say what is not happening: I don't know, he isn't working, they aren't coming.",
+    "I can say that I don't understand, without switching to English."
+  ],
+  "words": [
+    ["andika", "write"],
+    ["mauzo", "sales"],
+    ["hesabu", "count"],
+    ["subiri", "wait"],
+    ["hitaji", "need"],
+    ["msaada", "help"],
+    ["elewa", "understand"],
+    ["tafuta", "look for"],
+    ["ishi", "live"],
+    ["mteja, wateja", "customer, customers"]
+  ],
+  "scene": {
+    "en": "You walk through the office and stop at Akinyi's desk to see how the morning is going.",
+    "listenFor": "Who is not working today?",
+    "answer": "Kamau: 'Kamau hafanyi kazi leo.'"
+  },
+  "speakers": {
+    "A": { "name": "You", "voice": "m" },
+    "B": { "name": "Akinyi", "voice": "f" }
+  },
+  "you": "A",
+  "dialogue": [
+    { "id": "u02-d01", "who": "A", "sw": "Habari ya kazi, Akinyi? Unafanya nini?", "en": "How is work, Akinyi? What are you doing?", "verbs": [["u-na-fany-a", "you-now-do"]] },
+    { "id": "u02-d02", "who": "B", "sw": "Kazi ni nzuri. Ninaandika ripoti ya mauzo.", "en": "Work is good. I am writing the sales report.", "verbs": [["ni-na-andik-a", "I-now-write"]] },
+    { "id": "u02-d03", "who": "A", "sw": "Unaandika kwa Kiswahili?", "en": "Are you writing in Swahili?", "verbs": [["u-na-andik-a", "you-now-write"]] },
+    { "id": "u02-d04", "who": "B", "sw": "Hapana, siandiki kwa Kiswahili. Ninaandika kwa Kiingereza.", "en": "No, I am not writing in Swahili. I am writing in English.", "verbs": [["si-andik-i", "I.not-write"]] },
+    { "id": "u02-d05", "who": "A", "sw": "Na Otieno anafanya nini?", "en": "And what is Otieno doing?", "verbs": [["a-na-fany-a", "he-now-do"]] },
+    { "id": "u02-d06", "who": "B", "sw": "Anahesabu friji, na wateja wanasubiri.", "en": "He is counting fridges, and customers are waiting.", "verbs": [["a-na-hesabu", "he-now-count"], ["wa-na-subiri", "they-now-wait"]] },
+    { "id": "u02-d07", "who": "A", "sw": "Na Kamau anasaidia?", "en": "And is Kamau helping?", "verbs": [["a-na-saidi-a", "he-now-help"]] },
+    { "id": "u02-d08", "who": "B", "sw": "Hapana, Kamau hafanyi kazi leo.", "en": "No, Kamau is not working today.", "verbs": [["ha-fany-i kazi", "he.not-do work"]] },
+    { "id": "u02-d09", "who": "A", "sw": "Mnahitaji msaada?", "en": "Do you all need help?", "verbs": [["m-na-hitaji", "you.all-now-need"]] },
+    { "id": "u02-d10", "who": "B", "sw": "Hapana, hatuhitaji msaada. Asante sana.", "en": "No, we don't need help. Thank you very much.", "verbs": [["hatu-hitaji", "we.not-need"]] }
+  ],
+  "sentences": [
+    { "id": "u02-s01", "sw": "Unafanya nini?", "en": "What are you doing? (to one person)", "verbs": [["u-na-fany-a", "you-now-do"]] },
+    { "id": "u02-s02", "sw": "Ninaandika ripoti ya mauzo.", "en": "I am writing the sales report.", "alt": ["Naandika ripoti ya mauzo."], "verbs": [["ni-na-andik-a", "I-now-write"]] },
+    { "id": "u02-s03", "sw": "Siandiki kwa Kiingereza.", "en": "I am not writing in English.", "verbs": [["si-andik-i", "I.not-write"]] },
+    { "id": "u02-s04", "sw": "Unaelewa?", "en": "Do you understand? (to one person)", "alt": ["Umeelewa?"], "hear": "After explaining something, people often ask 'Umeelewa?' It means 'Have you understood?'", "verbs": [["u-na-elew-a", "you-now-understand"]] },
+    { "id": "u02-s05", "sw": "Samahani, sielewi.", "en": "Sorry, I don't understand.", "alt": ["Samahani, sijaelewa."], "hear": "You will also hear 'Sijaelewa', which is 'I haven't understood yet'.", "verbs": [["si-elew-i", "I.not-understand"]] },
+    { "id": "u02-s06", "sw": "Ninaelewa kidogo tu.", "en": "I understand only a little.", "alt": ["Naelewa kidogo tu."], "verbs": [["ni-na-elew-a", "I-now-understand"]] },
+    { "id": "u02-s07", "sw": "Sijui njia.", "en": "I don't know the way.", "verbs": [["si-ju-i", "I.not-know"]] },
+    { "id": "u02-s08", "sw": "Dereva hajui njia.", "en": "The driver doesn't know the way.", "verbs": [["ha-ju-i", "he.not-know"]] },
+    { "id": "u02-s09", "sw": "Unaishi wapi?", "en": "Where do you live? (to one person)", "alt": ["Unakaa wapi?"], "hear": "In Nairobi you will often hear 'Unakaa wapi?' instead. Kaa means 'stay' or 'sit'.", "verbs": [["u-na-ishi", "you-now-live"]] },
+    { "id": "u02-s10", "sw": "Ninaishi karibu na ofisi.", "en": "I live near the office.", "alt": ["Naishi karibu na ofisi.", "Ninakaa karibu na ofisi.", "Nakaa karibu na ofisi."], "note": "As a greeting, karibu is 'welcome'. It also means 'near'. Before a place, add na: karibu na ofisi, near the office.", "verbs": [["ni-na-ishi", "I-now-live"]] },
+    { "id": "u02-s11", "sw": "Otieno anafanya nini?", "en": "What is Otieno doing?", "verbs": [["a-na-fany-a", "he-now-do"]] },
+    { "id": "u02-s12", "sw": "Anahesabu friji.", "en": "He is counting the fridges.", "verbs": [["a-na-hesabu", "he-now-count"]] },
+    { "id": "u02-s13", "sw": "Kamau hafanyi kazi leo.", "en": "Kamau is not working today.", "verbs": [["ha-fany-i kazi", "he.not-do work"]] },
+    { "id": "u02-s14", "sw": "Wateja wanasubiri.", "en": "The customers are waiting.", "alt": ["Wateja wanangoja."], "hear": "You will also hear 'Wateja wanangoja'. Ngoja means 'wait' too, and is very common in speech.", "verbs": [["wa-na-subiri", "they-now-wait"]] },
+    { "id": "u02-s15", "sw": "Tunafanya kazi pamoja.", "en": "We work together.", "verbs": [["tu-na-fany-a kazi", "we-now-do work"]] },
+    { "id": "u02-s16", "sw": "Mnahitaji msaada?", "en": "Do you need help? (to a group)", "verbs": [["m-na-hitaji", "you.all-now-need"]] },
+    { "id": "u02-s17", "sw": "Hatuhitaji msaada, asante.", "en": "We don't need help, thank you.", "verbs": [["hatu-hitaji", "we.not-need"]] },
+    { "id": "u02-s18", "sw": "Unatafuta nini?", "en": "What are you looking for? (to one person)", "verbs": [["u-na-tafut-a", "you-now-look.for"]] },
+    { "id": "u02-s19", "sw": "Ninatafuta simu yangu.", "en": "I am looking for my phone.", "alt": ["Natafuta simu yangu."], "verbs": [["ni-na-tafut-a", "I-now-look.for"]] },
+    { "id": "u02-s20", "sw": "Ninakuja sasa hivi.", "en": "I am coming right now.", "alt": ["Nakuja sasa hivi.", "Ninakuja saa hii.", "Nakuja saa hii."], "hear": "In Nairobi you will also hear 'Nakuja saa hii'. It sounds like 'sahii'.", "verbs": [["ni-na-kuja", "I-now-come"]] },
+    { "id": "u02-s21", "sw": "Hawaji leo.", "en": "They are not coming today.", "note": "Kuja (come) loses its ku- here.", "hear": "In Nairobi you will also hear 'hawakuji'. Hawaji is the standard form.", "verbs": [["hawa-j-i", "they.not-come"]] },
+    { "id": "u02-s22", "sw": "Sitaki chai sasa, asante.", "en": "I don't want tea now, thank you.", "note": "On its own, 'Sitaki' sounds blunt, so keep the asante. 'Hapana, asante' and 'Asante, niko sawa' are softer ways to say no.", "verbs": [["si-tak-i", "I.not-want"]] },
+    { "id": "u02-s23", "sw": "Unapenda kazi yako?", "en": "Do you like your job? (to one person)", "alt": ["Unaipenda kazi yako?"], "verbs": [["u-na-pend-a", "you-now-like"]] },
+    { "id": "u02-s24", "sw": "Mnafanya kazi nzuri sana.", "en": "You are all doing very good work.", "alt": ["Nyote mnafanya kazi nzuri sana."], "verbs": [["m-na-fany-a", "you.all-now-do"]] }
+  ],
+  "grammar": {
+    "title": "Who is doing it, and who isn't",
+    "rule": "A Swahili verb is built in slots: who, when, action. **Ni-na-fanya** is I, now, do. Change the first slot and you change the person. **-na-** covers both 'I am doing' and 'I do'.\n\nFor 'not' in the present, three things change:\n1. The beginning becomes si-, hu-, ha-, hatu-, ham- or hawa-.\n2. **-na-** disappears.\n3. The last **-a** becomes **-i**.\n\nSo ninafanya becomes **si**fany**i**.\n\nVerbs that don't end in -a keep their ending: ninahitaji, sihitaji.",
+    "tables": [
+      { "head": ["Who", "does", "doesn't"], "rows": [
+        ["I", "ninafanya", "sifanyi"],
+        ["you", "unafanya", "hufanyi"],
+        ["he, she", "anafanya", "hafanyi"],
+        ["we", "tunafanya", "hatufanyi"],
+        ["you all", "mnafanya", "hamfanyi"],
+        ["they", "wanafanya", "hawafanyi"]
+      ] }
+    ],
+    "examples": [
+      { "id": "u02-g01", "sw": "Mimi ninajua, lakini yeye hajui.", "en": "I know, but he doesn't." },
+      { "id": "u02-g02", "sw": "Sisi tunakuja, lakini wao hawaji.", "en": "We are coming, but they are not." },
+      { "id": "u02-g03", "sw": "Sihitaji gari leo.", "en": "I don't need a car today." }
+    ],
+    "hear": "In everyday speech nina- shortens to na-: 'Nakuja', 'Nafanya kazi'. That is fine when you speak. Write the full form."
+  },
+  "drills": [
+    { "id": "u02-x01", "type": "gap", "cue": "I am working.", "q": "___ kazi.", "options": ["Ninafanya", "Unafanya", "Anafanya"], "answer": "Ninafanya", "full": "Ninafanya kazi.", "en": "I am working.", "why": "ni- is 'I'." },
+    { "id": "u02-x02", "type": "gap", "cue": "The customers are waiting.", "q": "Wateja ___.", "options": ["wanasubiri", "anasubiri", "mnasubiri"], "answer": "wanasubiri", "full": "Wateja wanasubiri.", "en": "The customers are waiting.", "why": "wa- is 'they'." },
+    { "id": "u02-x03", "type": "gap", "cue": "What are you all doing?", "q": "___ nini?", "options": ["Mnafanya", "Unafanya", "Tunafanya"], "answer": "Mnafanya", "full": "Mnafanya nini?", "en": "What are you all doing?", "why": "m- is 'all of you'. u- is one person." },
+    { "id": "u02-x04", "type": "change", "cue": "Say the opposite: I don't know.", "q": "Ninajua.", "options": ["Sijui.", "Sinajua.", "Sijua."], "answer": "Sijui.", "full": "Sijui.", "en": "I don't know.", "why": "si- replaces ni-, -na- drops, and -a becomes -i." },
+    { "id": "u02-x05", "type": "change", "cue": "Make it negative.", "q": "Anafanya kazi leo.", "options": ["Hafanyi kazi leo.", "Hanafanya kazi leo.", "Hafanya kazi leo."], "answer": "Hafanyi kazi leo.", "full": "Hafanyi kazi leo.", "en": "He is not working today.", "why": "ha- is 'he not', -na- drops, and -a becomes -i." },
+    { "id": "u02-x06", "type": "change", "cue": "Make it negative.", "q": "Tunaelewa.", "options": ["Hatuelewi.", "Hatunaelewa.", "Hatuelewa."], "answer": "Hatuelewi.", "full": "Hatuelewi.", "en": "We don't understand.", "why": "hatu- + elewa with -i at the end." },
+    { "id": "u02-x07", "type": "change", "cue": "Make it negative.", "q": "Wanajua njia.", "options": ["Hawajui njia.", "Hawanajua njia.", "Hajui njia."], "answer": "Hawajui njia.", "full": "Hawajui njia.", "en": "They don't know the way.", "why": "hawa- is 'they not'. ha- is only one person." },
+    { "id": "u02-x08", "type": "gap", "cue": "I don't need help.", "q": "___ msaada.", "options": ["Sihitaji", "Sihitaja", "Sinahitaji"], "answer": "Sihitaji", "full": "Sihitaji msaada.", "en": "I don't need help.", "why": "Hitaji doesn't end in -a, so its ending stays." },
+    { "id": "u02-x09", "type": "change", "cue": "Make it negative.", "q": "Unaelewa?", "options": ["Huelewi?", "Hunaelewa?", "Sielewi?"], "answer": "Huelewi?", "full": "Huelewi?", "en": "Don't you understand?", "why": "hu- is 'you not', for one person." },
+    { "id": "u02-x10", "type": "gap", "cue": "We don't want tea.", "q": "___ chai.", "options": ["Hatutaki", "Hatutaka", "Hamtaki"], "answer": "Hatutaki", "full": "Hatutaki chai.", "en": "We don't want tea.", "why": "hatu- is 'we not', and taka becomes taki." },
+    { "id": "u02-x11", "type": "gap", "cue": "Otieno is not coming today.", "q": "Otieno ___ leo.", "options": ["haji", "hawaji", "siji"], "answer": "haji", "full": "Otieno haji leo.", "en": "Otieno is not coming today.", "why": "ha- is one person. Kuja loses its ku- in this negative." },
+    { "id": "u02-x12", "type": "pick", "cue": "Which one means 'I don't understand'?", "options": ["Sielewi.", "Sijui.", "Sitaki."], "answer": "Sielewi.", "full": "Sielewi.", "en": "I don't understand.", "why": "Sijui is 'I don't know'. Sitaki is 'I don't want'." },
+    { "id": "u02-x13", "type": "change", "cue": "Change 'I' to 'we'.", "q": "Ninafanya kazi hapa.", "options": ["Tunafanya kazi hapa.", "Mnafanya kazi hapa.", "Wanafanya kazi hapa."], "answer": "Tunafanya kazi hapa.", "full": "Tunafanya kazi hapa.", "en": "We work here.", "why": "tu- is 'we'." },
+    { "id": "u02-x14", "type": "pick", "cue": "You ask Akinyi about two new drivers: where do they live?", "options": ["Wanaishi wapi?", "Unaishi wapi?", "Anaishi wapi?"], "answer": "Wanaishi wapi?", "full": "Wanaishi wapi?", "en": "Where do they live?", "why": "wa- is 'they'." },
+    { "id": "u02-x15", "type": "change", "cue": "Make it positive: I do want tea.", "q": "Sitaki chai.", "options": ["Ninataka chai.", "Ninataki chai.", "Nitaki chai."], "answer": "Ninataka chai.", "full": "Ninataka chai.", "en": "I want tea.", "why": "-na- comes back, and -i goes back to -a." },
+    { "id": "u02-x16", "type": "gap", "cue": "You all don't know.", "q": "Nyinyi ___.", "options": ["hamjui", "hatujui", "hawajui"], "answer": "hamjui", "full": "Nyinyi hamjui.", "en": "You all don't know.", "why": "ham- is 'you all not'." },
+    { "id": "u02-x17", "type": "gap", "cue": "Do you like your job? (one person)", "q": "___ kazi yako?", "options": ["Unapenda", "Mnapenda", "Anapenda"], "answer": "Unapenda", "full": "Unapenda kazi yako?", "en": "Do you like your job?", "why": "u- goes with yako: both mean one person." },
+    { "id": "u02-x18", "type": "change", "cue": "Say it about Akinyi.", "q": "Ninaandika ripoti.", "options": ["Akinyi anaandika ripoti.", "Akinyi unaandika ripoti.", "Akinyi wanaandika ripoti."], "answer": "Akinyi anaandika ripoti.", "full": "Akinyi anaandika ripoti.", "en": "Akinyi is writing a report.", "why": "a- is 'he' or 'she', and you need it even after a name." }
+  ],
+  "missions": [
+    { "id": "u02-m1", "task": "Ask a colleague what they are doing right now, then ask one more question about it.", "lines": [
+      { "id": "u02-m1a", "sw": "Unafanya nini?", "en": "What are you doing?" },
+      { "id": "u02-m1b", "sw": "Unahitaji msaada?", "en": "Do you need help?" },
+      { "id": "u02-m1c", "sw": "Kazi nzuri sana!", "en": "Very good work!" }
+    ] },
+    { "id": "u02-m2", "task": "The next time you don't follow something, say so in Swahili and ask for it again slowly.", "lines": [
+      { "id": "u02-m2a", "sw": "Samahani, sielewi.", "en": "Sorry, I don't understand." },
+      { "id": "u02-m2b", "sw": "Sema tena polepole, tafadhali.", "en": "Say it again slowly, please." },
+      { "id": "u02-m2c", "sw": "Ninaelewa kidogo tu.", "en": "I understand only a little." }
+    ] },
+    { "id": "u02-m3", "task": "Find out where someone you work with lives and how they come to work.", "lines": [
+      { "id": "u02-m3a", "sw": "Unaishi wapi?", "en": "Where do you live?" },
+      { "id": "u02-m3b", "sw": "Unakuja kazini kwa matatu?", "en": "Do you come to work by matatu?" },
+      { "id": "u02-m3c", "sw": "Ninaishi karibu na ofisi.", "en": "I live near the office." }
+    ] }
+  ],
+  "rolePlay": {
+    "scene": "Mid-morning in an office next to a warehouse in Nairobi.",
+    "me": "a manager walking round to see how the day is going",
+    "you": "Akinyi, who is writing the sales report and knows what everyone else is doing",
+    "extra": "Mention two colleagues, one who is busy and one who is not working today. Ask me what I am doing too."
+  }
+}

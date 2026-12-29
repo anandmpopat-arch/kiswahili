@@ -1,0 +1,11 @@
+{
+  "checked": "2026-12-29",
+  "links": [
+    { "name": "Radio Citizen", "url": "https://www.citizen.digital/radio/radio-citizen-13", "what": "Live Kenyan radio in Swahili. Fast, everyday talk.", "kind": "Listen" },
+    { "name": "KBC Radio Taifa", "url": "https://www.kbc.co.ke/radio/", "what": "Kenya's national Swahili station. Radio Taifa is the first player on the page. Clear, standard Swahili.", "kind": "Listen" },
+    { "name": "BBC News Swahili", "url": "https://www.bbc.com/swahili", "what": "News to read, watch and listen to.", "kind": "Read and listen" },
+    { "name": "DW Kiswahili", "url": "https://www.dw.com/sw/idhaa-ya-kiswahili/s-11588", "what": "News and features from Germany's world service, with audio and video.", "kind": "Read and listen" },
+    { "name": "Taifa Leo", "url": "https://taifaleo.nation.co.ke/", "what": "Kenya's daily Swahili newspaper. Start with the headlines.", "kind": "Read" },
+    { "name": "Language Transfer: Complete Swahili", "url": "https://www.languagetransfer.org/swahili", "what": "A free audio course, in English, that teaches you to build sentences aloud. Good for the car.", "kind": "Audio course" }
+  ]
+}

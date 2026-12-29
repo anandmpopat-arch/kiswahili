@@ -1,0 +1,147 @@
+{
+  "id": "u04",
+  "stage": 1,
+  "number": 4,
+  "title": "Where is the driver?",
+  "topic": "Where things are, and directions",
+  "canDo": [
+    "I can ask where a person or thing is, and say where I am.",
+    "I can say that someone or something is not here.",
+    "I can give a driver simple directions and ask the main question words."
+  ],
+  "words": [
+    ["kuna, hakuna", "there is, there isn't"],
+    ["msongamano", "traffic jam, crowding"],
+    ["nje", "outside"],
+    ["nyuma ya", "behind"],
+    ["mbele ya", "in front of"],
+    ["mbali", "far"],
+    ["kushoto", "left"],
+    ["kulia", "right"],
+    ["pinda", "turn"],
+    ["mkutano", "meeting"]
+  ],
+  "scene": {
+    "en": "You phone Kamau, a driver, to find out where he is with this morning's delivery.",
+    "listenFor": "Where is Otieno, and where are the receipts?",
+    "answer": "Otieno is at the shop (dukani). The receipts are in the vehicle (ndani ya gari)."
+  },
+  "speakers": {
+    "A": { "name": "You", "voice": "f" },
+    "B": { "name": "Kamau", "voice": "m" }
+  },
+  "you": "A",
+  "dialogue": [
+    { "id": "u04-d01", "who": "A", "sw": "Hallo, Kamau. Uko wapi sasa?", "en": "Hello, Kamau. Where are you now?", "verbs": [["u-ko", "you-be.at"]] },
+    { "id": "u04-d02", "who": "B", "sw": "Niko kwenye barabara ya Mombasa.", "en": "I am on Mombasa Road.", "hear": "In Nairobi most people keep the English road name: 'Niko Mombasa Road'.", "verbs": [["ni-ko", "I-be.at"]] },
+    { "id": "u04-d03", "who": "A", "sw": "Kuna msongamano wa magari?", "en": "Is there a traffic jam?" },
+    { "id": "u04-d04", "who": "B", "sw": "Ndiyo, kuna msongamano mkubwa hapa.", "en": "Yes, there is a big jam here.", "hear": "In Nairobi most people just say 'jam': 'Kuna jam'." },
+    { "id": "u04-d05", "who": "A", "sw": "Uko na Otieno?", "en": "Is Otieno with you?", "note": "Uko na plus a person means 'you are with' them.", "verbs": [["u-ko na", "you-be.at with"]] },
+    { "id": "u04-d06", "who": "B", "sw": "Hapana, Otieno hayuko hapa. Yuko dukani.", "en": "No, Otieno is not here. He is at the shop.", "verbs": [["hayu-ko", "he.not-be.at"], ["yu-ko", "he-be.at"]] },
+    { "id": "u04-d07", "who": "A", "sw": "Risiti ziko wapi?", "en": "Where are the receipts?", "verbs": [["zi-ko", "they-be.at"]] },
+    { "id": "u04-d08", "who": "B", "sw": "Ziko ndani ya gari.", "en": "They are in the vehicle.", "verbs": [["zi-ko", "they-be.at"]] },
+    { "id": "u04-d09", "who": "A", "sw": "Vizuri. Ofisi ya mteja iko wapi?", "en": "Good. Where is the customer's office?", "verbs": [["i-ko", "it-be.at"]] },
+    { "id": "u04-d10", "who": "B", "sw": "Iko nyuma ya benki, upande wa kushoto.", "en": "It is behind the bank, on the left.", "verbs": [["i-ko", "it-be.at"]] },
+    { "id": "u04-d11", "who": "A", "sw": "Sawa. Endesha polepole!", "en": "OK. Drive slowly!" }
+  ],
+  "sentences": [
+    { "id": "u04-s01", "sw": "Uko wapi sasa?", "en": "Where are you now? (to one person)", "verbs": [["u-ko", "you-be.at"]] },
+    { "id": "u04-s02", "sw": "Niko ofisini.", "en": "I am at the office.", "verbs": [["ni-ko", "I-be.at"]] },
+    { "id": "u04-s03", "sw": "Niko njiani.", "en": "I am on the way.", "note": "Njia is a way or path. Njiani is 'on the way'.", "verbs": [["ni-ko", "I-be.at"]] },
+    { "id": "u04-s04", "sw": "Kuna msongamano mkubwa wa magari.", "en": "There is a big traffic jam.", "hear": "In Nairobi: 'Kuna jam kubwa'. You will hear msongamano on the news.", "alt": ["Kuna msongamano mkubwa."] },
+    { "id": "u04-s05", "sw": "Otieno hayuko hapa.", "en": "Otieno is not here.", "verbs": [["hayu-ko", "he.not-be.at"]] },
+    { "id": "u04-s06", "sw": "Yuko dukani.", "en": "He is at the shop.", "hear": "In Nairobi: 'Ako dukani'. Yuko is the standard form.", "verbs": [["yu-ko", "he-be.at"]] },
+    { "id": "u04-s07", "sw": "Risiti ziko wapi?", "en": "Where are the receipts?", "verbs": [["zi-ko", "they-be.at"]] },
+    { "id": "u04-s08", "sw": "Ziko ndani ya gari.", "en": "They are in the vehicle. (about receipts)", "alt": ["Ziko kwenye gari.", "Ziko garini."], "verbs": [["zi-ko", "they-be.at"]] },
+    { "id": "u04-s09", "sw": "Ofisi yenu iko wapi?", "en": "Where is your office? (to people from a company)", "verbs": [["i-ko", "it-be.at"]] },
+    { "id": "u04-s10", "sw": "Iko nyuma ya benki.", "en": "It is behind the bank. (about an office)", "verbs": [["i-ko", "it-be.at"]] },
+    { "id": "u04-s11", "sw": "Iko upande wa kushoto.", "en": "It is on the left side. (about an office)", "verbs": [["i-ko", "it-be.at"]] },
+    { "id": "u04-s12", "sw": "Nenda moja kwa moja, kisha pinda kulia.", "en": "Go straight on, then turn right.", "alt": ["Nenda moja kwa moja, halafu pinda kulia."] },
+    { "id": "u04-s13", "sw": "Samahani, choo kiko wapi?", "en": "Excuse me, where is the toilet?", "note": "Choo takes kiko, not iko. Stage 2 explains why. For now, learn it whole." },
+    { "id": "u04-s14", "sw": "Kuna mtu ofisini?", "en": "Is there anyone in the office?", "alt": ["Kuna mtu yeyote ofisini?"] },
+    { "id": "u04-s15", "sw": "Hakuna mtu hapa.", "en": "There is nobody here." },
+    { "id": "u04-s16", "sw": "Hakuna shida.", "en": "No problem.", "alt": ["Hamna shida.", "Hakuna tatizo."] },
+    { "id": "u04-s17", "sw": "Tuko nje ya duka.", "en": "We are outside the shop.", "verbs": [["tu-ko", "we-be.at"]] },
+    { "id": "u04-s18", "sw": "Siko nyumbani leo.", "en": "I am not at home today.", "alt": ["Leo siko nyumbani."], "verbs": [["si-ko", "I.not-be.at"]] },
+    { "id": "u04-s19", "sw": "Wengine wako wapi?", "en": "Where are the others? (about people)", "verbs": [["wa-ko", "they-be.at"]] },
+    { "id": "u04-s20", "sw": "Ni mbali kutoka hapa?", "en": "Is it far from here?", "alt": ["Ni mbali na hapa?", "Iko mbali na hapa?", "Iko mbali kutoka hapa?"], "note": "You can also say mbali na, like karibu na. Before a named place it is the usual form: mbali na ofisi, far from the office." },
+    { "id": "u04-s21", "sw": "Si mbali, ni karibu sana.", "en": "It is not far, it is very near.", "alt": ["Haiko mbali, iko karibu sana."] },
+    { "id": "u04-s22", "sw": "Mko wapi? Tunasubiri.", "en": "Where are you all? We are waiting.", "alt": ["Mko wapi? Tunangoja."], "verbs": [["m-ko", "you.all-be.at"], ["tu-na-subiri", "we-now-wait"]] },
+    { "id": "u04-s23", "sw": "Meneja yuko kwenye mkutano.", "en": "The manager is in a meeting.", "alt": ["Meneja yuko mkutanoni."], "verbs": [["yu-ko", "he-be.at"]] },
+    { "id": "u04-s24", "sw": "Dereva yuko na nani?", "en": "Who is the driver with?", "verbs": [["yu-ko na", "he-be.at with"]] }
+  ],
+  "grammar": {
+    "title": "Where someone or something is",
+    "rule": "To say where someone is, use the person plus **-ko**: **ni**ko, **u**ko, **yu**ko, **tu**ko, **m**ko, **wa**ko. Notice yuko for 'he' and 'she'.\n\nFor one thing, like an office or a receipt, say **iko**. For several, say **ziko**. For 'not', put the negative beginning first: siko, hayuko, haiko.\n\nUse **ni** for what something is and **-ko** for where it is: Hii **ni** ofisi. Ofisi **iko** hapa.\n\n**Kuna** is 'there is'. **Hakuna** is 'there isn't'.",
+    "tables": [
+      { "head": ["Who or what", "is there", "is not there"], "rows": [
+        ["I", "niko", "siko"],
+        ["you", "uko", "huko"],
+        ["he, she", "yuko", "hayuko"],
+        ["we", "tuko", "hatuko"],
+        ["you all", "mko", "hamko"],
+        ["they", "wako", "hawako"],
+        ["one thing (ofisi)", "iko", "haiko"],
+        ["several (risiti)", "ziko", "haziko"]
+      ] },
+      { "caption": "Question words", "head": ["English", "Swahili"], "rows": [
+        ["who", "nani"],
+        ["what", "nini"],
+        ["where", "wapi"],
+        ["when", "lini"],
+        ["why", "kwa nini"],
+        ["how many", "ngapi (people: wangapi)"],
+        ["which, what kind", "gani"]
+      ] }
+    ],
+    "examples": [
+      { "id": "u04-g01", "sw": "Akinyi yuko benki.", "en": "Akinyi is at the bank." },
+      { "id": "u04-g02", "sw": "Simu yangu haiko hapa.", "en": "My phone is not here." },
+      { "id": "u04-g03", "sw": "Funguo ziko juu ya meza.", "en": "The keys are on the table." }
+    ],
+    "hear": "In Nairobi you will hear 'Ako wapi?' for 'Yuko wapi?' Say yuko."
+  },
+  "drills": [
+    { "id": "u04-x01", "type": "gap", "cue": "Where are you? (one person)", "q": "___ wapi?", "options": ["Uko", "Una", "Mko"], "answer": "Uko", "full": "Uko wapi?", "en": "Where are you?", "why": "u- is 'you' for one person, and -ko says where. Una is 'you have'. Mko is for a group." },
+    { "id": "u04-x02", "type": "gap", "cue": "Akinyi is at the office.", "q": "Akinyi ___ ofisini.", "options": ["yuko", "ni", "ana"], "answer": "yuko", "full": "Akinyi yuko ofisini.", "en": "Akinyi is at the office.", "why": "Use -ko for a place. Ni says what someone is." },
+    { "id": "u04-x03", "type": "change", "cue": "Make it negative.", "q": "Yuko hapa.", "options": ["Hayuko hapa.", "Hana hapa.", "Hawako hapa."], "answer": "Hayuko hapa.", "full": "Hayuko hapa.", "en": "She is not here.", "why": "Yuko becomes hayuko. Hawako is 'they are not'." },
+    { "id": "u04-x04", "type": "gap", "cue": "One receipt: the receipt is here.", "q": "Risiti ___ hapa.", "options": ["iko", "ziko", "yuko"], "answer": "iko", "full": "Risiti iko hapa.", "en": "The receipt is here.", "why": "One receipt takes iko, several take ziko. Yuko is for people." },
+    { "id": "u04-x05", "type": "change", "cue": "Now there are several receipts.", "q": "Risiti iko hapa.", "options": ["Risiti ziko hapa.", "Risiti wako hapa.", "Risiti mko hapa."], "answer": "Risiti ziko hapa.", "full": "Risiti ziko hapa.", "en": "The receipts are here.", "why": "Several things like receipts take ziko." },
+    { "id": "u04-x06", "type": "gap", "cue": "This is the office.", "q": "Hii ___ ofisi.", "options": ["ni", "iko", "ina"], "answer": "ni", "full": "Hii ni ofisi.", "en": "This is the office.", "why": "Ni says what something is." },
+    { "id": "u04-x07", "type": "gap", "cue": "The office is behind the bank.", "q": "Ofisi ___ nyuma ya benki.", "options": ["iko", "ina", "yuko"], "answer": "iko", "full": "Ofisi iko nyuma ya benki.", "en": "The office is behind the bank.", "why": "-ko says where, and an office is a thing: iko." },
+    { "id": "u04-x08", "type": "gap", "cue": "We are on the way.", "q": "___ njiani.", "options": ["Tuko", "Tuna", "Mko"], "answer": "Tuko", "full": "Tuko njiani.", "en": "We are on the way.", "why": "tu- is 'we'. Tuna is 'we have'." },
+    { "id": "u04-x09", "type": "change", "cue": "Make it negative.", "q": "Kuna chai.", "options": ["Hakuna chai.", "Haiko chai.", "Sina chai."], "answer": "Hakuna chai.", "full": "Hakuna chai.", "en": "There is no tea.", "why": "Kuna, 'there is', becomes hakuna. Sina is 'I don't have'." },
+    { "id": "u04-x10", "type": "gap", "cue": "When are you coming?", "q": "Unakuja ___?", "options": ["lini", "wapi", "nani"], "answer": "lini", "full": "Unakuja lini?", "en": "When are you coming?", "why": "Lini is 'when'. It usually comes at the end." },
+    { "id": "u04-x11", "type": "gap", "cue": "Why are you waiting?", "q": "___ unasubiri?", "options": ["Kwa nini", "Nani", "Ngapi"], "answer": "Kwa nini", "full": "Kwa nini unasubiri?", "en": "Why are you waiting?", "why": "Kwa nini is 'why'. It usually comes first." },
+    { "id": "u04-x12", "type": "gap", "cue": "Who is in the office?", "q": "___ yuko ofisini?", "options": ["Nani", "Nini", "Lini"], "answer": "Nani", "full": "Nani yuko ofisini?", "en": "Who is in the office?", "why": "Nani is 'who'. Nini is 'what'." },
+    { "id": "u04-x13", "type": "change", "cue": "Make it negative.", "q": "Wako ndani.", "options": ["Hawako ndani.", "Hayuko ndani.", "Hatuko ndani."], "answer": "Hawako ndani.", "full": "Hawako ndani.", "en": "They are not inside.", "why": "hawa- is 'they not'." },
+    { "id": "u04-x14", "type": "pick", "cue": "The office is behind the bank. Which one is right?", "options": ["Iko nyuma ya benki.", "Iko mbele ya benki.", "Iko ndani ya benki."], "answer": "Iko nyuma ya benki.", "full": "Iko nyuma ya benki.", "en": "It is behind the bank.", "why": "Nyuma is behind, mbele is in front, ndani is inside." },
+    { "id": "u04-x15", "type": "pick", "cue": "Tell the driver to turn left.", "options": ["Pinda kushoto.", "Pinda kulia.", "Nenda moja kwa moja."], "answer": "Pinda kushoto.", "full": "Pinda kushoto.", "en": "Turn left.", "why": "Kushoto is left, kulia is right." },
+    { "id": "u04-x16", "type": "gap", "cue": "I am not at home.", "q": "___ nyumbani.", "options": ["Siko", "Sina", "Hayuko"], "answer": "Siko", "full": "Siko nyumbani.", "en": "I am not at home.", "why": "si- + ko. Sina is 'I don't have'." },
+    { "id": "u04-x17", "type": "change", "cue": "You hear this in Nairobi. Say it in standard Swahili.", "q": "Ako wapi?", "options": ["Yuko wapi?", "Ana wapi?", "Iko wapi?"], "answer": "Yuko wapi?", "full": "Yuko wapi?", "en": "Where is he?", "why": "For he and she, the standard form is yuko." },
+    { "id": "u04-x18", "type": "gap", "cue": "How many drivers are there?", "q": "Kuna madereva ___?", "options": ["wangapi", "gani", "lini"], "answer": "wangapi", "full": "Kuna madereva wangapi?", "en": "How many drivers are there?", "why": "Ngapi becomes wangapi when you count people." }
+  ],
+  "missions": [
+    { "id": "u04-m1", "task": "Phone or message someone and ask where they are, in Swahili.", "lines": [
+      { "id": "u04-m1a", "sw": "Uko wapi sasa?", "en": "Where are you now?" },
+      { "id": "u04-m1b", "sw": "Uko mbali?", "en": "Are you far away?" },
+      { "id": "u04-m1c", "sw": "Niko njiani.", "en": "I am on the way." }
+    ] },
+    { "id": "u04-m2", "task": "Ask where something is in a shop, office or building, even if you already know.", "lines": [
+      { "id": "u04-m2a", "sw": "Samahani, choo kiko wapi?", "en": "Excuse me, where is the toilet?" },
+      { "id": "u04-m2b", "sw": "Benki iko wapi?", "en": "Where is the bank?" },
+      { "id": "u04-m2c", "sw": "Ni mbali kutoka hapa?", "en": "Is it far from here?" }
+    ] },
+    { "id": "u04-m3", "task": "Give a driver or rider directions in Swahili for the last part of a trip.", "lines": [
+      { "id": "u04-m3a", "sw": "Nenda moja kwa moja.", "en": "Go straight on." },
+      { "id": "u04-m3b", "sw": "Pinda kushoto.", "en": "Turn left." },
+      { "id": "u04-m3c", "sw": "Simama hapa, tafadhali.", "en": "Stop here, please." }
+    ] }
+  ],
+  "rolePlay": {
+    "scene": "A phone call in the middle of a busy morning in Nairobi.",
+    "me": "a manager at the office who needs to know where the delivery is",
+    "you": "Kamau, a friendly delivery driver stuck in traffic",
+    "extra": "Make me ask where you are, who is with you and where the receipts are. Then ask me for directions to our office."
+  }
+}

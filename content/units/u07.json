@@ -1,0 +1,145 @@
+{
+  "id": "u07",
+  "stage": 1,
+  "number": 7,
+  "title": "Yesterday and tomorrow",
+  "topic": "Weekend news and plans",
+  "canDo": [
+    "I can ask about someone's weekend and tell them about mine.",
+    "I can say what happened yesterday and what didn't.",
+    "I can say what will happen tomorrow, and promise to call."
+  ],
+  "words": [
+    ["harusi", "wedding"],
+    ["hongera", "congratulations"],
+    ["safiri", "travel"],
+    ["panda", "get on, climb"],
+    ["rudi", "go back, come back"],
+    ["lala", "sleep"],
+    ["chelewa", "be late"],
+    ["pata", "get"],
+    ["lipa", "pay"],
+    ["piga simu", "make a phone call"]
+  ],
+  "scene": {
+    "en": "It is Monday. Wanjiku is back from a family wedding upcountry, and you tell her what went wrong on Saturday.",
+    "listenFor": "Why did the delivery not arrive on Saturday?",
+    "answer": "The driver had a problem on the way: 'Alipata shida njiani.'"
+  },
+  "speakers": {
+    "A": { "name": "You", "voice": "m" },
+    "B": { "name": "Wanjiku", "voice": "f" }
+  },
+  "you": "A",
+  "dialogue": [
+    { "id": "u07-d01", "who": "A", "sw": "Karibu tena, Wanjiku. Ulienda wapi wikendi?", "en": "Welcome back, Wanjiku. Where did you go at the weekend?", "verbs": [["u-li-end-a", "you-did-go"]] },
+    { "id": "u07-d02", "who": "B", "sw": "Nilienda Nyeri, kwenye harusi ya dada yangu.", "en": "I went to Nyeri, to my sister's wedding.", "verbs": [["ni-li-end-a", "I-did-go"]] },
+    { "id": "u07-d03", "who": "A", "sw": "Hongera! Mlisafiri kwa treni?", "en": "Congratulations! Did you all travel by train?", "verbs": [["m-li-safiri", "you.all-did-travel"]] },
+    { "id": "u07-d04", "who": "B", "sw": "Hapana, hatukusafiri kwa treni. Tulipanda matatu.", "en": "No, we didn't travel by train. We took a matatu.", "verbs": [["hatu-ku-safiri", "we.not-did-travel"], ["tu-li-pand-a", "we-did-get.on"]] },
+    { "id": "u07-d05", "who": "A", "sw": "Ulirudi lini?", "en": "When did you come back?", "verbs": [["u-li-rudi", "you-did-return"]] },
+    { "id": "u07-d06", "who": "B", "sw": "Nilirudi jana usiku. Sikulala vizuri.", "en": "I came back last night. I didn't sleep well.", "verbs": [["ni-li-rudi", "I-did-return"], ["si-ku-lal-a", "I.not-did-sleep"]] },
+    { "id": "u07-d07", "who": "A", "sw": "Pole sana. Jumamosi mzigo haukufika.", "en": "Sorry to hear that. On Saturday the delivery did not arrive.", "verbs": [["hau-ku-fik-a", "it.not-did-arrive"]] },
+    { "id": "u07-d08", "who": "B", "sw": "Kwa nini? Dereva hakuja?", "en": "Why? Didn't the driver come?", "verbs": [["ha-ku-ja", "he.not-did-come"]] },
+    { "id": "u07-d09", "who": "A", "sw": "Hakuja. Alipata shida njiani.", "en": "He didn't. He had a problem on the way.", "verbs": [["ha-ku-ja", "he.not-did-come"], ["a-li-pat-a", "he-did-get"]] },
+    { "id": "u07-d10", "who": "B", "sw": "Atakuja kesho?", "en": "Will he come tomorrow?", "verbs": [["a-ta-kuja", "he-will-come"]] },
+    { "id": "u07-d11", "who": "A", "sw": "Ndiyo, atafika kesho asubuhi. Hatachelewa.", "en": "Yes, he will arrive tomorrow morning. He won't be late.", "verbs": [["a-ta-fik-a", "he-will-arrive"], ["ha-ta-chelew-a", "he.not-will-be.late"]] },
+    { "id": "u07-d12", "who": "B", "sw": "Sawa. Nitampigia simu leo jioni.", "en": "OK. I will phone him this evening.", "verbs": [["ni-ta-m-pig-i-a simu", "I-will-him-hit-for phone"]] }
+  ],
+  "sentences": [
+    { "id": "u07-s01", "sw": "Ulienda wapi wikendi?", "en": "Where did you go at the weekend? (to one person)", "alt": ["Ulikwenda wapi wikendi?", "Wikendi ulienda wapi?"], "verbs": [["u-li-end-a", "you-did-go"]] },
+    { "id": "u07-s02", "sw": "Nilienda mjini jana.", "en": "I went to town yesterday.", "alt": ["Nilikwenda mjini jana.", "Jana nilienda mjini."], "verbs": [["ni-li-end-a", "I-did-go"]] },
+    { "id": "u07-s03", "sw": "Sikuenda kazini jana.", "en": "I did not go to work yesterday.", "alt": ["Sikwenda kazini jana.", "Jana sikuenda kazini."], "verbs": [["si-ku-end-a", "I.not-did-go"]] },
+    { "id": "u07-s04", "sw": "Sitaenda kesho.", "en": "I will not go tomorrow.", "alt": ["Sitakwenda kesho.", "Kesho sitaenda."], "verbs": [["si-ta-end-a", "I.not-will-go"]] },
+    { "id": "u07-s05", "sw": "Hongera sana!", "en": "Many congratulations!", "alt": ["Hongera!"] },
+    { "id": "u07-s06", "sw": "Tulisafiri kwa matatu.", "en": "We travelled by matatu.", "verbs": [["tu-li-safiri", "we-did-travel"]] },
+    { "id": "u07-s07", "sw": "Ulirudi lini?", "en": "When did you come back? (to one person)", "verbs": [["u-li-rudi", "you-did-return"]] },
+    { "id": "u07-s08", "sw": "Nilirudi jana usiku.", "en": "I came back last night.", "alt": ["Nilirudi usiku wa jana."], "verbs": [["ni-li-rudi", "I-did-return"]] },
+    { "id": "u07-s09", "sw": "Sikulala vizuri.", "en": "I didn't sleep well.", "verbs": [["si-ku-lal-a", "I.not-did-sleep"]] },
+    { "id": "u07-s10", "sw": "Dereva hakuja jana.", "en": "The driver didn't come yesterday.", "alt": ["Jana dereva hakuja."], "verbs": [["ha-ku-ja", "he.not-did-come"]] },
+    { "id": "u07-s11", "sw": "Alipata shida njiani.", "en": "He had a problem on the way.", "note": "Literally 'he got trouble on the way'.", "alt": ["Alikuwa na shida njiani."], "verbs": [["a-li-pat-a", "he-did-get"]] },
+    { "id": "u07-s12", "sw": "Mzigo haukufika.", "en": "The delivery did not arrive.", "note": "Mzigo takes u-, so 'not' is hau-.", "verbs": [["hau-ku-fik-a", "it.not-did-arrive"]] },
+    { "id": "u07-s13", "sw": "Atakuja kesho asubuhi.", "en": "He will come tomorrow morning.", "alt": ["Kesho asubuhi atakuja."], "verbs": [["a-ta-kuja", "he-will-come"]] },
+    { "id": "u07-s14", "sw": "Hatachelewa.", "en": "He will not be late.", "verbs": [["ha-ta-chelew-a", "he.not-will-be.late"]] },
+    { "id": "u07-s15", "sw": "Nitakupigia simu kesho.", "en": "I will call you tomorrow.", "note": "Swahili 'hits' a phone: piga simu.", "alt": ["Nitakupigia kesho.", "Kesho nitakupigia simu."], "verbs": [["ni-ta-ku-pig-i-a simu", "I-will-you-hit-for phone"]] },
+    { "id": "u07-s16", "sw": "Tutafungua kesho saa mbili.", "en": "We will open at eight tomorrow.", "alt": ["Kesho tutafungua saa mbili.", "Tutafungua saa mbili kesho."], "verbs": [["tu-ta-fungu-a", "we-will-open"]] },
+    { "id": "u07-s17", "sw": "Hatutafanya kazi Jumapili.", "en": "We will not work on Sunday.", "alt": ["Jumapili hatutafanya kazi."], "verbs": [["hatu-ta-fany-a kazi", "we.not-will-do work"]] },
+    { "id": "u07-s18", "sw": "Wateja hawakulipa jana.", "en": "The customers did not pay yesterday.", "alt": ["Jana wateja hawakulipa."], "verbs": [["hawa-ku-lip-a", "they.not-did-pay"]] },
+    { "id": "u07-s19", "sw": "Watalipa wiki ijayo.", "en": "They will pay next week.", "note": "Wiki ijayo is 'the week that is coming'. Last week is wiki iliyopita.", "alt": ["Wiki ijayo watalipa."], "verbs": [["wa-ta-lip-a", "they-will-pay"]] },
+    { "id": "u07-s20", "sw": "Mlifanya kazi nzuri jana.", "en": "You all did good work yesterday.", "alt": ["Jana mlifanya kazi nzuri."], "verbs": [["m-li-fany-a", "you.all-did-do"]] },
+    { "id": "u07-s21", "sw": "Utafika saa ngapi?", "en": "What time will you arrive? (to one person)", "verbs": [["u-ta-fik-a", "you-will-arrive"]] },
+    { "id": "u07-s22", "sw": "Sikuelewa. Sema tena, tafadhali.", "en": "I didn't understand. Say it again, please.", "alt": ["Sikuelewa. Tafadhali sema tena.", "Sikuelewa. Rudia, tafadhali."], "verbs": [["si-ku-elew-a", "I.not-did-understand"]] },
+    { "id": "u07-s23", "sw": "Tulikula nyama choma.", "en": "We ate roast meat.", "verbs": [["tu-li-kula", "we-did-eat"]] },
+    { "id": "u07-s24", "sw": "Utakunywa chai au kahawa?", "en": "Will you have tea or coffee? (to one person)", "alt": ["Utakunywa chai ama kahawa?"], "hear": "In Nairobi 'ama' is just as common for 'or': 'Chai ama kahawa?'", "verbs": [["u-ta-kunywa", "you-will-drink"]] }
+  ],
+  "grammar": {
+    "title": "Did, didn't, will, won't",
+    "rule": "The middle slot says when. Put **-li-** there for the past and **-ta-** for the future: ni**li**enda (I went), ni**ta**enda (I will go).\n\nFor 'not', use the six negative beginnings you know. The future keeps -ta-: si**ta**enda. The past changes -li- to **-ku-**: si**ku**enda. The last -a stays.\n\nThe short verbs kuja, kula and kunywa keep their own ku- after -li- and -ta-: nili**ku**ja, nita**ku**la. In 'didn't' there is only one ku: si**ku**ja, si**ku**la.",
+    "tables": [
+      { "caption": "Past: arrived, didn't arrive", "head": ["Who", "did", "didn't"], "rows": [
+        ["I", "nilifika", "sikufika"],
+        ["you", "ulifika", "hukufika"],
+        ["he, she", "alifika", "hakufika"],
+        ["we", "tulifika", "hatukufika"],
+        ["you all", "mlifika", "hamkufika"],
+        ["they", "walifika", "hawakufika"]
+      ] },
+      { "caption": "Future: will arrive, won't arrive", "head": ["Who", "will", "won't"], "rows": [
+        ["I", "nitafika", "sitafika"],
+        ["you", "utafika", "hutafika"],
+        ["he, she", "atafika", "hatafika"],
+        ["we", "tutafika", "hatutafika"],
+        ["you all", "mtafika", "hamtafika"],
+        ["they", "watafika", "hawatafika"]
+      ] }
+    ],
+    "examples": [
+      { "id": "u07-g01", "sw": "Alikuja jana, lakini hatakuja leo.", "en": "He came yesterday, but he won't come today." },
+      { "id": "u07-g02", "sw": "Hatukufika jana. Tutafika kesho.", "en": "We didn't arrive yesterday. We will arrive tomorrow." },
+      { "id": "u07-g03", "sw": "Sikula asubuhi.", "en": "I didn't eat in the morning." }
+    ],
+    "hear": "You will hear both 'nilienda' and 'nilikwenda' for 'I went', and 'nitaenda' and 'nitakwenda' for 'I will go'. All are correct. In Nairobi you will also hear an extra ku in 'didn't': 'hakukuja', 'sikukula'. The standard forms are hakuja and sikula."
+  },
+  "drills": [
+    { "id": "u07-x01", "type": "gap", "cue": "I went to town yesterday.", "q": "___ mjini jana.", "options": ["Nilienda", "Ninaenda", "Nitaenda"], "answer": "Nilienda", "full": "Nilienda mjini jana.", "en": "I went to town yesterday.", "why": "-li- is the past." },
+    { "id": "u07-x02", "type": "gap", "cue": "I will call you tomorrow.", "q": "___ simu kesho.", "options": ["Nitakupigia", "Nilikupigia", "Ninakupigia"], "answer": "Nitakupigia", "full": "Nitakupigia simu kesho.", "en": "I will call you tomorrow.", "why": "-ta- is the future." },
+    { "id": "u07-x03", "type": "change", "cue": "Make it negative.", "q": "Nilienda jana.", "options": ["Sikuenda jana.", "Silienda jana.", "Sitaenda jana."], "answer": "Sikuenda jana.", "full": "Sikuenda jana.", "en": "I didn't go yesterday.", "why": "In 'didn't', -li- becomes -ku-." },
+    { "id": "u07-x04", "type": "change", "cue": "Make it negative.", "q": "Nitaenda kesho.", "options": ["Sitaenda kesho.", "Sikuenda kesho.", "Sitaendi kesho."], "answer": "Sitaenda kesho.", "full": "Sitaenda kesho.", "en": "I won't go tomorrow.", "why": "The future keeps -ta- and the last -a: si- + ta + enda. Sikuenda is 'I didn't go'." },
+    { "id": "u07-x05", "type": "change", "cue": "Make it negative.", "q": "Dereva alikuja.", "options": ["Dereva hakuja.", "Dereva sikuja.", "Dereva halikuja."], "answer": "Dereva hakuja.", "full": "Dereva hakuja.", "en": "The driver didn't come.", "why": "ha- is 'he not'. Sikuja is 'I didn't come'." },
+    { "id": "u07-x06", "type": "change", "cue": "Make it negative.", "q": "Watalipa kesho.", "options": ["Hawatalipa kesho.", "Hawakulipa kesho.", "Hamtalipa kesho."], "answer": "Hawatalipa kesho.", "full": "Hawatalipa kesho.", "en": "They won't pay tomorrow.", "why": "hawa- is 'they not', and the future keeps -ta-." },
+    { "id": "u07-x07", "type": "change", "cue": "Make it negative.", "q": "Tulilala vizuri.", "options": ["Hatukulala vizuri.", "Hatulilala vizuri.", "Hatutalala vizuri."], "answer": "Hatukulala vizuri.", "full": "Hatukulala vizuri.", "en": "We didn't sleep well.", "why": "hatu- + ku + lala. -li- never stays in the negative." },
+    { "id": "u07-x08", "type": "change", "cue": "Move it from yesterday to tomorrow.", "q": "Alifika jana.", "options": ["Atafika kesho.", "Alifika kesho.", "Anafika jana."], "answer": "Atafika kesho.", "full": "Atafika kesho.", "en": "He will arrive tomorrow.", "why": "-li- (past) becomes -ta- (future)." },
+    { "id": "u07-x09", "type": "change", "cue": "Move it from tomorrow to yesterday.", "q": "Tutafungua kesho.", "options": ["Tulifungua jana.", "Tutafungua jana.", "Tunafungua jana."], "answer": "Tulifungua jana.", "full": "Tulifungua jana.", "en": "We opened yesterday.", "why": "-ta- (future) becomes -li- (past)." },
+    { "id": "u07-x10", "type": "gap", "cue": "The customers didn't pay.", "q": "Wateja ___.", "options": ["hawakulipa", "hakulipa", "hawatalipa"], "answer": "hawakulipa", "full": "Wateja hawakulipa.", "en": "The customers didn't pay.", "why": "hawa- is 'they not', and -ku- is 'did'." },
+    { "id": "u07-x11", "type": "gap", "cue": "You all did good work.", "q": "___ kazi nzuri.", "options": ["Mlifanya", "Ulifanya", "Walifanya"], "answer": "Mlifanya", "full": "Mlifanya kazi nzuri.", "en": "You all did good work.", "why": "m- is 'all of you'." },
+    { "id": "u07-x12", "type": "gap", "cue": "Will you come tomorrow? (one person)", "q": "___ kesho?", "options": ["Utakuja", "Ulikuja", "Mtakuja"], "answer": "Utakuja", "full": "Utakuja kesho?", "en": "Will you come tomorrow?", "why": "u- is one person, and -ta- is 'will'." },
+    { "id": "u07-x13", "type": "pick", "cue": "Which one means 'He won't be late'?", "options": ["Hatachelewa.", "Hakuchelewa.", "Atachelewa."], "answer": "Hatachelewa.", "full": "Hatachelewa.", "en": "He won't be late.", "why": "Hakuchelewa is 'he wasn't late'. Atachelewa is 'he will be late'." },
+    { "id": "u07-x14", "type": "gap", "cue": "I didn't eat in the morning.", "q": "___ asubuhi.", "options": ["Sikula", "Sitakula", "Silikula"], "answer": "Sikula", "full": "Sikula asubuhi.", "en": "I didn't eat in the morning.", "why": "One ku is enough: si- + ku + la." },
+    { "id": "u07-x15", "type": "gap", "cue": "We ate meat yesterday.", "q": "___ nyama jana.", "options": ["Tulikula", "Tunakula", "Hatukula"], "answer": "Tulikula", "full": "Tulikula nyama jana.", "en": "We ate meat yesterday.", "why": "-li- is the past, and kula keeps its ku-." },
+    { "id": "u07-x16", "type": "change", "cue": "Make it positive: I did understand.", "q": "Sikuelewa.", "options": ["Nilielewa.", "Nikuelewa.", "Nitaelewa."], "answer": "Nilielewa.", "full": "Nilielewa.", "en": "I understood.", "why": "si- goes back to ni-, and -ku- goes back to -li-." },
+    { "id": "u07-x17", "type": "gap", "cue": "The delivery did not arrive yesterday.", "q": "Mzigo ___ jana.", "options": ["haukufika", "hawakufika", "hautafika"], "answer": "haukufika", "full": "Mzigo haukufika jana.", "en": "The delivery did not arrive yesterday.", "why": "Mzigo takes u-, so 'it didn't' is hau- + ku." },
+    { "id": "u07-x18", "type": "pick", "cue": "On Monday you ask a friend when they came back.", "options": ["Ulirudi lini?", "Utarudi lini?", "Unarudi lini?"], "answer": "Ulirudi lini?", "full": "Ulirudi lini?", "en": "When did you come back?", "why": "It has already happened, so -li-." }
+  ],
+  "missions": [
+    { "id": "u07-m1", "task": "Ask someone what they did yesterday or at the weekend, then ask one more question about it.", "lines": [
+      { "id": "u07-m1a", "sw": "Ulifanya nini jana?", "en": "What did you do yesterday?" },
+      { "id": "u07-m1b", "sw": "Ulienda wapi wikendi?", "en": "Where did you go at the weekend?" },
+      { "id": "u07-m1c", "sw": "Ulirudi lini?", "en": "When did you come back?" }
+    ] },
+    { "id": "u07-m2", "task": "Tell someone two things you will do tomorrow and one thing you won't.", "lines": [
+      { "id": "u07-m2a", "sw": "Kesho nitafanya kazi.", "en": "Tomorrow I will work." },
+      { "id": "u07-m2b", "sw": "Nitakupigia simu kesho.", "en": "I will call you tomorrow." },
+      { "id": "u07-m2c", "sw": "Sitaenda mjini.", "en": "I won't go to town." }
+    ] },
+    { "id": "u07-m3", "task": "This evening, say aloud three things you did today. Tell them to someone if you can.", "lines": [
+      { "id": "u07-m3a", "sw": "Leo nilifanya kazi.", "en": "Today I worked." },
+      { "id": "u07-m3b", "sw": "Nilikula nyama choma.", "en": "I ate roast meat." },
+      { "id": "u07-m3c", "sw": "Nilirudi nyumbani jioni.", "en": "I came home in the evening." }
+    ] }
+  ],
+  "rolePlay": {
+    "scene": "Monday morning at work, just after the weekend.",
+    "me": "a manager who asks about the weekend and explains a delivery that went wrong on Saturday",
+    "you": "Wanjiku, a colleague who has just come back from a family wedding in Nyeri",
+    "extra": "Ask me what I did at the weekend. Then ask what happened with the delivery and what will happen tomorrow, so that I need both past and future."
+  }
+}

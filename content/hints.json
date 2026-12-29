@@ -1,0 +1,31 @@
+{
+  "about": "Hindi and Urdu helpers. 'forms' are the Swahili words that bring up the hint, in small letters. 'same' is a true relative, 'careful' is a false friend.",
+  "hints": [
+    { "forms": ["asubuhi"], "kind": "same", "sw": "asubuhi", "hi": "subah", "en": "morning" },
+    { "forms": ["habari"], "kind": "same", "sw": "habari", "hi": "khabar", "en": "news" },
+    { "forms": ["karibu"], "kind": "same", "sw": "karibu", "hi": "kareeb", "en": "near" },
+    { "forms": ["salama"], "kind": "same", "sw": "salama", "hi": "salaamat", "en": "safe and well" },
+    { "forms": ["hesabu", "anahesabu", "hatujahesabu", "mmehesabu", "hesabuni"], "kind": "same", "sw": "hesabu", "hi": "hisaab", "en": "counting, accounts" },
+    { "forms": ["duka", "dukani"], "kind": "same", "sw": "duka", "hi": "dukaan", "en": "shop" },
+    { "forms": ["pesa"], "kind": "same", "sw": "pesa", "hi": "paisa", "en": "money" },
+    { "forms": ["gari"], "kind": "same", "sw": "gari", "hi": "gaadi", "en": "vehicle" },
+    { "forms": ["dhamana"], "kind": "same", "sw": "dhamana", "hi": "zamaanat", "en": "guarantee (in Hindi, mostly bail)" },
+    { "forms": ["lakini"], "kind": "same", "sw": "lakini", "hi": "lekin", "en": "but" },
+    { "forms": ["tarehe"], "kind": "same", "sw": "tarehe", "hi": "taareekh", "en": "date" },
+    { "forms": ["baada"], "kind": "same", "sw": "baada ya", "hi": "ke baad", "en": "after" },
+    { "forms": ["ijumaa"], "kind": "same", "sw": "Ijumaa", "hi": "Jumma", "en": "Friday" },
+    { "forms": ["tayari"], "kind": "same", "sw": "tayari", "hi": "taiyaar", "en": "ready" },
+    { "forms": ["chai"], "kind": "same", "sw": "chai", "hi": "chai", "en": "tea" },
+    { "forms": ["tulisafiri", "hatukusafiri", "mlisafiri", "safiri", "safari", "usafiri"], "kind": "same", "sw": "safiri, safari", "hi": "safar", "en": "travel, journey" },
+    { "forms": ["swali"], "kind": "same", "sw": "swali", "hi": "sawaal", "en": "question" },
+    { "forms": ["laki"], "kind": "same", "sw": "laki", "hi": "lakh", "en": "one hundred thousand" },
+    { "forms": ["zaidi"], "kind": "same", "sw": "zaidi", "hi": "zyaada", "en": "more" },
+    { "forms": ["safi"], "kind": "same", "sw": "safi", "hi": "saaf", "en": "clean" },
+    { "forms": ["bure"], "kind": "careful", "sw": "bure", "hi": "bure", "en": "Swahili bure is 'free of charge'. Hindi bure is 'bad'." },
+    { "forms": ["jina"], "kind": "careful", "sw": "jina", "hi": "jeena", "en": "Swahili jina is 'name'. Hindi jeena is 'to live'." },
+    { "forms": ["jana"], "kind": "careful", "sw": "jana", "hi": "jaana", "en": "Swahili jana is 'yesterday'. Hindi jaana is 'to go'." },
+    { "forms": ["dada"], "kind": "careful", "sw": "dada", "hi": "daada", "en": "Swahili dada is 'sister'. Hindi daada is 'grandfather'." },
+    { "forms": ["mama"], "kind": "careful", "sw": "mama", "hi": "maama", "en": "Swahili mama is 'mother'. Hindi maama is 'mother's brother'." },
+    { "forms": ["barabara"], "kind": "careful", "sw": "barabara", "hi": "baraabar", "en": "Swahili barabara is 'road'. Hindi baraabar is 'equal' or 'right'." }
+  ]
+}

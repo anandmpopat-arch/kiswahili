@@ -1,0 +1,138 @@
+{
+  "id": "u05",
+  "stage": 1,
+  "number": 5,
+  "title": "Loading the lorry",
+  "topic": "Requests and instructions",
+  "canDo": [
+    "I can tell one person or a team what to do, and what not to do.",
+    "I can ask for something politely with 'naomba' and 'tafadhali'.",
+    "I can ask someone to repeat, to show me something or to help me."
+  ],
+  "words": [
+    ["weka", "put"],
+    ["lete", "bring"],
+    ["beba", "carry"],
+    ["pakia", "load"],
+    ["angusha", "drop"],
+    ["fungua", "open"],
+    ["funga", "close"],
+    ["mlango", "door"],
+    ["nzito", "heavy (about a fridge)"],
+    ["naomba", "I'd like, may I have"]
+  ],
+  "scene": {
+    "en": "You are in the warehouse with Nafula, getting fridges ready to load.",
+    "listenFor": "What does Nafula ask about that you don't want yet?",
+    "answer": "The irons: 'Usilete pasi sasa.'"
+  },
+  "speakers": {
+    "A": { "name": "You", "voice": "m" },
+    "B": { "name": "Nafula", "voice": "f" }
+  },
+  "you": "A",
+  "dialogue": [
+    { "id": "u05-d01", "who": "A", "sw": "Nafula, njoo hapa tafadhali.", "en": "Nafula, come here please." },
+    { "id": "u05-d02", "who": "B", "sw": "Ndiyo, bosi. Ninakuja.", "en": "Yes, boss. I am coming.", "verbs": [["ni-na-kuja", "I-now-come"]] },
+    { "id": "u05-d03", "who": "A", "sw": "Lete friji mbili ndogo.", "en": "Bring two small fridges." },
+    { "id": "u05-d04", "who": "B", "sw": "Sawa. Niweke wapi?", "en": "OK. Where should I put them?", "note": "Drop -na- and change the last -a to -e: ninaweka (I put) becomes niweke (should I put). Learn this one whole for now.", "verbs": [["ni-wek-e", "I-put-should"]] },
+    { "id": "u05-d05", "who": "A", "sw": "Weka hapa, karibu na mlango.", "en": "Put them here, near the door." },
+    { "id": "u05-d06", "who": "B", "sw": "Na pasi?", "en": "And the irons?" },
+    { "id": "u05-d07", "who": "A", "sw": "Usilete pasi sasa. Subiri kidogo.", "en": "Don't bring the irons now. Wait a little.", "verbs": [["usi-let-e", "don't-bring"]] },
+    { "id": "u05-d08", "who": "B", "sw": "Naomba msaada. Friji hii ni nzito.", "en": "I need some help, please. This fridge is heavy.", "verbs": [["na-omb-a", "I.now-ask.for"]] },
+    { "id": "u05-d09", "who": "A", "sw": "Njooni hapa, nyote! Tusaidieni.", "en": "Come here, all of you! Help us.", "verbs": [["tu-saidi-e-ni", "us-help--you.all"]] },
+    { "id": "u05-d10", "who": "B", "sw": "Asanteni. Bebeni polepole.", "en": "Thank you all. Carry it slowly.", "verbs": [["beb-e-ni", "carry--you.all"]] },
+    { "id": "u05-d11", "who": "A", "sw": "Msiangushe friji!", "en": "Don't drop the fridge!", "verbs": [["msi-angush-e", "you.all.don't-drop"]] },
+    { "id": "u05-d12", "who": "B", "sw": "Sawa, bosi. Fungua mlango, tafadhali.", "en": "OK, boss. Open the door, please." }
+  ],
+  "sentences": [
+    { "id": "u05-s01", "sw": "Njoo hapa, tafadhali.", "en": "Come here, please. (to one person)", "hear": "In Nairobi you will also hear 'Kuja hapa'. Njoo is the standard form.", "alt": ["Tafadhali njoo hapa."] },
+    { "id": "u05-s02", "sw": "Njooni hapa, nyote.", "en": "Come here, all of you." },
+    { "id": "u05-s03", "sw": "Lete friji mbili.", "en": "Bring two fridges. (to one person)", "alt": ["Leta friji mbili."], "hear": "'Leta' is just as common in Nairobi." },
+    { "id": "u05-s04", "sw": "Niweke wapi?", "en": "Where should I put it?", "verbs": [["ni-wek-e", "I-put-should"]] },
+    { "id": "u05-s05", "sw": "Weka hapa, karibu na mlango.", "en": "Put it here, near the door. (to one person)" },
+    { "id": "u05-s06", "sw": "Usiweke hapo.", "en": "Don't put it there. (to one person)", "alt": ["Usiweke pale."], "verbs": [["usi-wek-e", "don't-put"]] },
+    { "id": "u05-s07", "sw": "Subiri kidogo.", "en": "Wait a little. (to one person)", "alt": ["Ngoja kidogo."], "hear": "In Nairobi you will hear 'Ngoja kidogo' just as often. Ngoja is another word for 'wait'." },
+    { "id": "u05-s08", "sw": "Subirini hapa.", "en": "Wait here. (to a group)", "alt": ["Ngojeni hapa."], "verbs": [["subiri-ni", "wait-you.all"]] },
+    { "id": "u05-s09", "sw": "Naomba msaada.", "en": "I would like some help, please.", "alt": ["Ninaomba msaada.", "Naomba msaada, tafadhali.", "Tafadhali naomba msaada."], "verbs": [["na-omb-a", "I.now-ask.for"]] },
+    { "id": "u05-s10", "sw": "Naomba maji ya kunywa.", "en": "May I have some drinking water, please?", "alt": ["Ninaomba maji ya kunywa.", "Naomba maji ya kunywa, tafadhali.", "Tafadhali naomba maji ya kunywa."], "verbs": [["na-omb-a", "I.now-ask.for"]] },
+    { "id": "u05-s11", "sw": "Nisaidie, tafadhali.", "en": "Please help me. (to one person)", "alt": ["Tafadhali nisaidie.", "Naomba unisaidie."], "verbs": [["ni-saidi-e", "me-help"]] },
+    { "id": "u05-s12", "sw": "Friji hii ni nzito.", "en": "This fridge is heavy.", "alt": ["Hii friji ni nzito."], "hear": "In Nairobi you will often hear 'Hii friji ni nzito', with hii first." },
+    { "id": "u05-s13", "sw": "Bebeni polepole.", "en": "Carry it slowly. (to a group)", "verbs": [["beb-e-ni", "carry--you.all"]] },
+    { "id": "u05-s14", "sw": "Msiangushe friji!", "en": "Don't drop the fridge! (to a group)", "verbs": [["msi-angush-e", "you.all.don't-drop"]] },
+    { "id": "u05-s15", "sw": "Fungua mlango.", "en": "Open the door. (to one person)" },
+    { "id": "u05-s16", "sw": "Funga mlango, tafadhali.", "en": "Close the door, please. (to one person)", "alt": ["Tafadhali funga mlango."] },
+    { "id": "u05-s17", "sw": "Pakieni friji kwenye gari.", "en": "Load the fridges into the vehicle. (to a group)", "alt": ["Pakieni friji ndani ya gari.", "Pakieni friji garini."], "verbs": [["paki-e-ni", "load--you.all"]] },
+    { "id": "u05-s18", "sw": "Hesabu tena.", "en": "Count again. (to one person)" },
+    { "id": "u05-s19", "sw": "Nenda ofisini sasa.", "en": "Go to the office now. (to one person)" },
+    { "id": "u05-s20", "sw": "Nipe risiti, tafadhali.", "en": "Give me the receipt, please. (to one person)", "alt": ["Tafadhali nipe risiti."], "verbs": [["ni-p-e", "me-give"]] },
+    { "id": "u05-s21", "sw": "Nionyeshe risiti yako.", "en": "Show me your receipt. (to one person)", "verbs": [["ni-onyesh-e", "me-show"]] },
+    { "id": "u05-s22", "sw": "Usisahau risiti.", "en": "Don't forget the receipt. (to one person)", "verbs": [["usi-sahau", "don't-forget"]] },
+    { "id": "u05-s23", "sw": "Niambie tena, polepole.", "en": "Tell me again, slowly. (to one person)", "verbs": [["ni-ambi-e", "me-tell"]] },
+    { "id": "u05-s24", "sw": "Usijali, hakuna shida.", "en": "Don't worry, there is no problem. (to one person)", "verbs": [["usi-jali", "don't-worry"]] }
+  ],
+  "grammar": {
+    "title": "Do this, don't do that",
+    "rule": "To tell one person, use the bare verb: **Weka!** (put). For a group, the last -a becomes **-e** and you add **-ni**: **Wekeni!** Verbs that don't end in -a just add -ni: **Subirini!**\n\nFor 'don't', start with **usi-** (one person) or **msi-** (a group), and the last -a becomes **-e**: **Usiweke**, **Msiweke**. Verbs that don't end in -a keep their ending: **Usisubiri**, **Usisahau**.\n\nThree common verbs are irregular: **njoo** (come), **nenda** (go) and **lete** (bring).\n\nTo be polite, add **tafadhali**, or say **naomba** and what you want: Naomba maji.",
+    "tables": [
+      { "head": ["To say", "One person", "A group"], "rows": [
+        ["Put!", "Weka!", "Wekeni!"],
+        ["Don't put!", "Usiweke!", "Msiweke!"],
+        ["Wait!", "Subiri!", "Subirini!"],
+        ["Don't wait!", "Usisubiri!", "Msisubiri!"],
+        ["Come!", "Njoo!", "Njooni!"],
+        ["Go!", "Nenda!", "Nendeni!"],
+        ["Bring!", "Lete!", "Leteni!"]
+      ] }
+    ],
+    "examples": [
+      { "id": "u05-g01", "sw": "Fungeni mlango, tafadhali.", "en": "Close the door, please. (to a group)" },
+      { "id": "u05-g02", "sw": "Usifungue mlango.", "en": "Don't open the door." },
+      { "id": "u05-g03", "sw": "Nipe dakika tano.", "en": "Give me five minutes." }
+    ],
+    "hear": "A bare command from a manager can sound sharp. Adding tafadhali, or starting with naomba, softens it."
+  },
+  "drills": [
+    { "id": "u05-x01", "type": "gap", "cue": "Tell one person: put it here.", "q": "___ hapa.", "options": ["Weka", "Wekani", "Unaweka"], "answer": "Weka", "full": "Weka hapa.", "en": "Put it here.", "why": "For one person, use the bare verb." },
+    { "id": "u05-x02", "type": "change", "cue": "Say it to a group.", "q": "Weka hapa.", "options": ["Wekeni hapa.", "Wekani hapa.", "Mweka hapa."], "answer": "Wekeni hapa.", "full": "Wekeni hapa.", "en": "Put it here, all of you.", "why": "The last -a becomes -e before -ni." },
+    { "id": "u05-x03", "type": "change", "cue": "Say it to a group.", "q": "Subiri hapa.", "options": ["Subirini hapa.", "Subireni hapa.", "Njooni hapa."], "answer": "Subirini hapa.", "full": "Subirini hapa.", "en": "Wait here, all of you.", "why": "Subiri doesn't end in -a, so just add -ni." },
+    { "id": "u05-x04", "type": "change", "cue": "Say don't.", "q": "Weka hapo.", "options": ["Usiweke hapo.", "Usiweka hapo.", "Huweki hapo."], "answer": "Usiweke hapo.", "full": "Usiweke hapo.", "en": "Don't put it there.", "why": "usi- at the front and -e at the end. Huweki would be 'you don't put'." },
+    { "id": "u05-x05", "type": "change", "cue": "Say don't, to a group.", "q": "Fungeni mlango.", "options": ["Msifunge mlango.", "Usifunge mlango.", "Msifunga mlango."], "answer": "Msifunge mlango.", "full": "Msifunge mlango.", "en": "Don't close the door, all of you.", "why": "msi- is for a group, and the verb ends in -e." },
+    { "id": "u05-x06", "type": "gap", "cue": "Tell one person: come here.", "q": "___ hapa.", "options": ["Njoo", "Nenda", "Njooni"], "answer": "Njoo", "full": "Njoo hapa.", "en": "Come here.", "why": "Njoo is 'come', nenda is 'go'. Njooni is for a group." },
+    { "id": "u05-x07", "type": "gap", "cue": "Tell a group: go to the office.", "q": "___ ofisini.", "options": ["Nendeni", "Njooni", "Nenda"], "answer": "Nendeni", "full": "Nendeni ofisini.", "en": "Go to the office, all of you.", "why": "Nenda becomes nendeni for a group." },
+    { "id": "u05-x08", "type": "pick", "cue": "You are a guest and would like some water. What is the polite way?", "options": ["Naomba maji.", "Lete maji!", "Nina maji."], "answer": "Naomba maji.", "full": "Naomba maji.", "en": "May I have some water, please?", "why": "Naomba is 'I ask for'. Nina maji is 'I have water'." },
+    { "id": "u05-x09", "type": "gap", "cue": "Don't forget the receipt.", "q": "___ risiti.", "options": ["Usisahau", "Usisahaue", "Husahau"], "answer": "Usisahau", "full": "Usisahau risiti.", "en": "Don't forget the receipt.", "why": "Sahau doesn't end in -a, so its ending stays." },
+    { "id": "u05-x10", "type": "gap", "cue": "Tell the whole team: don't drop the fridge!", "q": "___ friji!", "options": ["Msiangushe", "Usiangushe", "Msiangusha"], "answer": "Msiangushe", "full": "Msiangushe friji!", "en": "Don't drop the fridge!", "why": "msi- for a group, and -e at the end." },
+    { "id": "u05-x11", "type": "change", "cue": "Say it to one person.", "q": "Leteni risiti.", "options": ["Lete risiti.", "Letee risiti.", "Unaleta risiti."], "answer": "Lete risiti.", "full": "Lete risiti.", "en": "Bring the receipt.", "why": "Drop the -ni. Lete already ends in -e: it is irregular." },
+    { "id": "u05-x12", "type": "change", "cue": "Say it to a group.", "q": "Njoo ndani.", "options": ["Njooni ndani.", "Njoeni ndani.", "Nendeni ndani."], "answer": "Njooni ndani.", "full": "Njooni ndani.", "en": "Come inside, all of you.", "why": "Njoo just adds -ni." },
+    { "id": "u05-x13", "type": "gap", "cue": "Give me five minutes.", "q": "___ dakika tano.", "options": ["Nipe", "Nina", "Niko"], "answer": "Nipe", "full": "Nipe dakika tano.", "en": "Give me five minutes.", "why": "Nipe is 'give me': ni- (me) + -pe (give)." },
+    { "id": "u05-x14", "type": "pick", "cue": "A customer is anxious. Tell them not to worry.", "options": ["Usijali.", "Usisahau.", "Usilete."], "answer": "Usijali.", "full": "Usijali.", "en": "Don't worry.", "why": "Usisahau is 'don't forget'. Usilete is 'don't bring'." },
+    { "id": "u05-x15", "type": "gap", "cue": "Please help me.", "q": "___, tafadhali.", "options": ["Nisaidie", "Usisaidie", "Ninasaidia"], "answer": "Nisaidie", "full": "Nisaidie, tafadhali.", "en": "Help me, please.", "why": "ni- here is 'me', and the verb ends in -e." },
+    { "id": "u05-x16", "type": "change", "cue": "Take away the 'don't'.", "q": "Usifunge mlango.", "options": ["Funga mlango.", "Funge mlango.", "Fungua mlango."], "answer": "Funga mlango.", "full": "Funga mlango.", "en": "Close the door.", "why": "Usi- goes and -a comes back. Fungua is 'open'." },
+    { "id": "u05-x17", "type": "gap", "cue": "Tell the team: count again.", "q": "___ tena.", "options": ["Hesabuni", "Hesabeni", "Hesabu"], "answer": "Hesabuni", "full": "Hesabuni tena.", "en": "Count again, all of you.", "why": "Hesabu doesn't end in -a, so just add -ni." },
+    { "id": "u05-x18", "type": "pick", "cue": "You didn't catch it. Ask the person to tell you again, slowly.", "options": ["Niambie tena, polepole.", "Nipe tena, polepole.", "Nenda tena, polepole."], "answer": "Niambie tena, polepole.", "full": "Niambie tena, polepole.", "en": "Tell me again, slowly.", "why": "Niambie is 'tell me'. Nipe is 'give me'." }
+  ],
+  "missions": [
+    { "id": "u05-m1", "task": "Ask for something politely with 'naomba' today: water, tea, a receipt or five minutes.", "lines": [
+      { "id": "u05-m1a", "sw": "Naomba maji ya kunywa.", "en": "May I have some drinking water, please?" },
+      { "id": "u05-m1b", "sw": "Naomba risiti.", "en": "May I have a receipt, please?" },
+      { "id": "u05-m1c", "sw": "Naomba dakika tano.", "en": "May I have five minutes, please?" }
+    ] },
+    { "id": "u05-m2", "task": "Give one clear instruction in Swahili at work or at home, then thank the person.", "lines": [
+      { "id": "u05-m2a", "sw": "Weka hapa, tafadhali.", "en": "Put it here, please." },
+      { "id": "u05-m2b", "sw": "Funga mlango, tafadhali.", "en": "Close the door, please." },
+      { "id": "u05-m2c", "sw": "Asante, kazi nzuri.", "en": "Thank you, good work." }
+    ] },
+    { "id": "u05-m3", "task": "At a market or shop, ask for a lower price in Swahili.", "lines": [
+      { "id": "u05-m3a", "sw": "Punguza bei kidogo.", "en": "Bring the price down a little." },
+      { "id": "u05-m3b", "sw": "Nina shilingi mia tano tu.", "en": "I only have five hundred shillings." },
+      { "id": "u05-m3c", "sw": "Sawa, nipe mbili.", "en": "All right, give me two." }
+    ] }
+  ],
+  "rolePlay": {
+    "scene": "A warehouse in Nairobi. A team is loading fridges and irons onto a delivery vehicle.",
+    "me": "the person in charge of the loading",
+    "you": "Nafula, who works in the warehouse and asks for clear instructions before she moves anything",
+    "extra": "Ask me where to put things and what to load first. Sometimes have two colleagues with you, so that I have to use the group form."
+  }
+}

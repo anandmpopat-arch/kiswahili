@@ -1,0 +1,57 @@
+{
+  "checked": "2026-12-29",
+  "intro": "Seven rules shape every session. Each one rests on published research. Every link here was opened and checked before it was listed.",
+  "rules": [
+    {
+      "title": "Recalling beats re-reading",
+      "text": "Every card, drill and role-play asks you for the answer before it shows you one. A review of ten study techniques gave its top rating to testing yourself and to spreading practice out, and a low rating to rereading and highlighting. In an experiment with foreign-language words, studying them again after learning them made no difference to later recall. Being tested on them again made a large difference.",
+      "sources": [
+        { "name": "Dunlosky and colleagues, 2013", "url": "https://www.psychologicalscience.org/news/releases/which-study-strategies-make-the-grade.html" },
+        { "name": "Karpicke and Roediger, 2008", "url": "https://pubmed.ncbi.nlm.nih.gov/18276894/" }
+      ]
+    },
+    {
+      "title": "Spacing beats cramming",
+      "text": "The app decides when you see each sentence again, and leaves a longer gap each time you get it right. A meta-analysis of 48 experiments with 3,411 learners found that spacing out language practice had a medium-to-large effect. Longer gaps did better on later tests.",
+      "sources": [
+        { "name": "Kim and Webb, 2022", "url": "https://eld.bl.uk/catalog/100152978253_0x000001" }
+      ]
+    },
+    {
+      "title": "Four kinds of practice, in balance",
+      "text": "Paul Nation argues that a well designed course gives roughly equal time to four things: understanding messages, producing messages, studying the language itself, and becoming fluent. Each session touches all four, through the dialogue, the speaking, the cards and drills, and the timed rounds.",
+      "sources": [
+        { "name": "Nation, 2007", "url": "https://openaccess.wgtn.ac.nz/articles/journal_contribution/The_four_strands/12552167" }
+      ]
+    },
+    {
+      "title": "Explaining the rules helps",
+      "text": "Each unit gives you one short rule and then drills it. A meta-analysis of 34 studies found that explicit teaching worked better overall than leaving learners to pick up the rules. For Swahili, the main challenge for foreign learners is using the noun class system consistently, so that becomes the spine of the grammar from Stage 2.",
+      "sources": [
+        { "name": "Goo, Granena, Yilmaz and Novella", "url": "https://www.degruyterbrill.com/document/doi/10.1075/sibil.48.18goo/html" },
+        { "name": "Muaka, 2023", "url": "https://ceeol.com/search/chapter-detail?id=1194230" }
+      ]
+    },
+    {
+      "title": "Real conversation, with correction",
+      "text": "This is what the daily mission and the AI practice prompt are for. A review of the research on interaction found it effective for developing a second language, although many things affect how well it works. It treats correction as a central part of that interaction.",
+      "sources": [
+        { "name": "Loewen and Sato, 2018", "url": "https://www.cambridge.org/core/product/78A156EE200F744F5978F99BFB073DBE" }
+      ]
+    },
+    {
+      "title": "Learn the words first, then meet them in listening",
+      "text": "Listening alone builds vocabulary slowly. Across 24 studies, learners picked up only 9 to 18 percent of the new words they met while reading, listening or watching, and 6 to 17 percent when tested later. So the app teaches the key sentences directly, then brings them back in the dialogues.",
+      "sources": [
+        { "name": "Webb, Uchihara and Yanagisawa, 2023", "url": "https://www.cambridge.org/core/product/E38E3468FD2090B1FA3051051DE8E70C" }
+      ]
+    },
+    {
+      "title": "Hours matter most of all",
+      "text": "The US State Department, which trains diplomats, lists about 36 weeks for Swahili, or 828 class hours plus self-study, to reach level 3 in speaking and listening on the government's own scale. Your goal is different, but the lesson holds. Short daily sessions add up, and so does every conversation outside the app. The Progress tab counts both.",
+      "sources": [
+        { "name": "US State Department, language training", "url": "https://www.state.gov/foreign-language-training/" }
+      ]
+    }
+  ]
+}

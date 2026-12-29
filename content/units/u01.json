@@ -1,0 +1,134 @@
+{
+  "id": "u01",
+  "stage": 1,
+  "number": 1,
+  "title": "Good morning at the gate",
+  "topic": "Greetings and respect",
+  "canDo": [
+    "I can greet one person, a group, or an elder with respect, and give the right reply.",
+    "I can ask how someone's work and home are, and answer the same questions.",
+    "I can ask a person's name, thank a group and say goodbye properly."
+  ],
+  "words": [
+    ["shikamoo", "respectful greeting to an elder"],
+    ["marahaba", "the reply to shikamoo"],
+    ["hujambo", "how are you? (one person)"],
+    ["salama", "safe, well"],
+    ["njema", "good (in wishes)"],
+    ["mzee", "elder, older man"],
+    ["ndani", "inside"],
+    ["mtoto, watoto", "child, children"],
+    ["jina", "name"],
+    ["wote, nyote", "all of them, all of you"]
+  ],
+  "scene": {
+    "en": "It is Monday morning. You arrive at work and stop to greet Mzee Juma, the older guard at the gate, and the other guards with him.",
+    "listenFor": "After the morning, what does Mzee Juma ask you about?",
+    "answer": "Home: 'Habari ya nyumbani?'"
+  },
+  "speakers": {
+    "A": { "name": "Mzee Juma", "voice": "m" },
+    "B": { "name": "You", "voice": "f" }
+  },
+  "you": "B",
+  "dialogue": [
+    { "id": "u01-d01", "who": "B", "sw": "Shikamoo, Mzee Juma.", "en": "Greetings, Mzee Juma. (with respect)", "note": "Shikamoo is how a younger person greets someone clearly older. In Kenya you will hear it mostly at the coast and from schoolchildren. Between adults in Nairobi, 'Habari ya asubuhi, mzee?' is more usual.", "check": "Who would you say 'Shikamoo' to in Nairobi, if anyone? Would an older guard like to hear it, or find it odd?" },
+    { "id": "u01-d02", "who": "A", "sw": "Marahaba. Habari ya asubuhi?", "en": "Marahaba. How is your morning?", "note": "Marahaba is the only reply to Shikamoo. 'Habari ya...' means 'news of...'." },
+    { "id": "u01-d03", "who": "B", "sw": "Nzuri sana, asante. Habari ya kazi?", "en": "Very good, thank you. How is work?" },
+    { "id": "u01-d04", "who": "A", "sw": "Kazi ni nzuri. Habari ya nyumbani?", "en": "Work is good. How are things at home?" },
+    { "id": "u01-d05", "who": "B", "sw": "Salama. Watoto wako hawajambo?", "en": "All well. Are your children well?" },
+    { "id": "u01-d06", "who": "A", "sw": "Hawajambo, asante.", "en": "They are well, thank you." },
+    { "id": "u01-d07", "who": "B", "sw": "Na nyinyi nyote, hamjambo?", "en": "And all of you, how are you?", "note": "Said to the other guards. Nyinyi is 'you' for a group; you will also see it written ninyi." },
+    { "id": "u01-d08", "who": "A", "sw": "Hatujambo. Karibu ndani.", "en": "We are fine. Come in, you are welcome." },
+    { "id": "u01-d09", "who": "B", "sw": "Asanteni sana. Kazi njema!", "en": "Thank you all very much. Have a good day at work!" },
+    { "id": "u01-d10", "who": "A", "sw": "Asante. Siku njema!", "en": "Thank you. Have a good day!" }
+  ],
+  "sentences": [
+    { "id": "u01-s01", "sw": "Habari ya asubuhi?", "en": "Good morning. (literally 'news of the morning?')", "alt": ["Habari za asubuhi?"], "note": "'Habari za asubuhi?' is just as correct." },
+    { "id": "u01-s02", "sw": "Nzuri sana, asante.", "en": "Very well, thank you. (your reply to 'Habari ya asubuhi?')", "alt": ["Njema sana, asante."], "hear": "Many people answer 'Mzuri'. Nzuri is the right form, because it describes habari." },
+    { "id": "u01-s03", "sw": "Hujambo?", "en": "How are you? (to one person, the -jambo greeting)" },
+    { "id": "u01-s04", "sw": "Sijambo, asante.", "en": "I am fine, thank you. (your reply to 'Hujambo?')" },
+    { "id": "u01-s05", "sw": "Hamjambo?", "en": "How are you? (to a group, the -jambo greeting)" },
+    { "id": "u01-s06", "sw": "Hatujambo.", "en": "We are fine. (your reply to 'Hamjambo?')" },
+    { "id": "u01-s07", "sw": "Shikamoo, mzee.", "en": "Greetings, sir. (with respect, to an elder)" },
+    { "id": "u01-s08", "sw": "Marahaba.", "en": "Your reply when someone says 'Shikamoo'" },
+    { "id": "u01-s09", "sw": "Habari yako?", "en": "How are you? (to one person, literally 'your news?')", "alt": ["Habari zako?"] },
+    { "id": "u01-s10", "sw": "Habari zenu?", "en": "How are you? (to a group, literally 'your news?')", "alt": ["Habari yenu?"], "note": "-ako is 'your' for one person. -enu is 'your' for a group." },
+    { "id": "u01-s11", "sw": "Habari ya kazi?", "en": "How is work?", "alt": ["Habari za kazi?"] },
+    { "id": "u01-s12", "sw": "Kazi ni nzuri.", "en": "Work is good." },
+    { "id": "u01-s13", "sw": "Habari ya nyumbani?", "en": "How are things at home?", "alt": ["Habari za nyumbani?"], "note": "Nyumba is a house. Add -ni for a place: nyumbani, at home." },
+    { "id": "u01-s14", "sw": "Salama kabisa.", "en": "Perfectly safe and well. (two words, your reply to 'Habari ya nyumbani?')" },
+    { "id": "u01-s15", "sw": "Watoto wako hawajambo?", "en": "Are your children well? (to one person)" },
+    { "id": "u01-s16", "sw": "Wote hawajambo.", "en": "They are all well.", "alt": ["Hawajambo wote."] },
+    { "id": "u01-s17", "sw": "Karibu ndani.", "en": "Come in, you are welcome. (to one person)", "alt": ["Karibu, ingia.", "Ingia, karibu."] },
+    { "id": "u01-s18", "sw": "Karibuni ofisini.", "en": "Welcome to the office. (to a group)" },
+    { "id": "u01-s19", "sw": "Asanteni sana.", "en": "Thank you all very much." },
+    { "id": "u01-s20", "sw": "Kazi njema!", "en": "Have a good day at work! (a two-word wish)" },
+    { "id": "u01-s21", "sw": "Kwaheri, tutaonana kesho.", "en": "Goodbye, see you tomorrow.", "alt": ["Kwa heri, tutaonana kesho.", "Kwaheri, tuonane kesho.", "Kwaherini, tutaonana kesho.", "Kwaherini, tuonane kesho."], "verbs": [["tu-ta-on-an-a", "we-will-see-each.other"]] },
+    { "id": "u01-s22", "sw": "Samahani, jina lako ni nani?", "en": "Excuse me, what is your name?", "note": "Swahili asks 'who' (nani), not 'what', for a name.", "alt": ["Samahani, unaitwa nani?", "Samahani, jina lako nani?"] },
+    { "id": "u01-s23", "sw": "Nimefurahi kukutana nawe.", "en": "I am pleased to meet you.", "alt": ["Nimefurahi kukutana na wewe.", "Nafurahi kukutana nawe.", "Ninafurahi kukutana nawe.", "Nafurahi kukutana na wewe.", "Ninafurahi kukutana na wewe.", "Nimefurahi kukufahamu.", "Nimefurahi kukujua."], "verbs": [["ni-me-furahi", "I-have-be.happy"], ["ku-kutan-a nawe", "to-meet with.you"]] },
+    { "id": "u01-s24", "sw": "Pole na kazi.", "en": "I can see you are working hard. (a kind word to someone who is busy, literally 'sorry with the work')", "alt": ["Pole kwa kazi."], "note": "It shows you have noticed someone's effort.", "check": "Is 'Pole na kazi' or 'Pole kwa kazi' more natural in Nairobi?" }
+  ],
+  "grammar": {
+    "title": "One person or a group",
+    "rule": "Swahili greetings change when you speak to more than one person.\n\nWith **-jambo**, the beginning changes: **hu**jambo? (you), **ham**jambo? (all of you). You answer **si**jambo (I) or **hatu**jambo (we).\n\nWith **karibu** and **asante**, add **-ni** for a group: karibu**ni**, asante**ni**.\n\n'Your' is **-ako** for one person and **-enu** for a group: habari y**ako**, habari z**enu**. The y- or z- goes with habari, not with the people: habari zako and habari yenu are just as right.\n\nLearn the beginnings si-, hu-, ha-, hatu-, ham-, hawa- well. In the next unit the same six mean 'not' in front of a verb.",
+    "tables": [
+      { "head": ["To say", "One", "Group"], "rows": [
+        ["How are you?", "Hujambo?", "Hamjambo?"],
+        ["I am / we are fine", "Sijambo", "Hatujambo"],
+        ["He or she is / they are fine", "Hajambo", "Hawajambo"],
+        ["Welcome", "Karibu", "Karibuni"],
+        ["Thank you", "Asante", "Asanteni"],
+        ["Your news?", "Habari yako?", "Habari zenu?"]
+      ] }
+    ],
+    "examples": [
+      { "id": "u01-g01", "sw": "Karibuni, wageni.", "en": "Welcome, guests." },
+      { "id": "u01-g02", "sw": "Mama hajambo.", "en": "Mother is well." },
+      { "id": "u01-g03", "sw": "Asanteni kwa kazi nzuri.", "en": "Thank you all for the good work." }
+    ],
+    "hear": "Among friends in Nairobi you will hear 'Sasa?', answered 'Poa'. 'Habari yako?' is right with everyone, and is the safe choice with elders, customers and people you have just met. 'Hujambo?' and 'Hamjambo?' are correct but more formal: you will hear them mostly at meetings and in speeches.",
+    "check": "Is 'Sasa?' answered with 'Poa' still the usual casual greeting, and does it sound fine from a manager to staff?"
+  },
+  "drills": [
+    { "id": "u01-x01", "type": "pick", "cue": "You greet one colleague. What do you say?", "options": ["Hujambo?", "Hamjambo?", "Hawajambo?"], "answer": "Hujambo?", "full": "Hujambo?", "en": "How are you?", "why": "hu- is for one person. ham- is for a group." },
+    { "id": "u01-x02", "type": "pick", "cue": "You greet the whole warehouse team. What do you say?", "options": ["Hamjambo?", "Hujambo?", "Hajambo?"], "answer": "Hamjambo?", "full": "Hamjambo?", "en": "How are you all?", "why": "ham- is 'all of you'." },
+    { "id": "u01-x03", "type": "gap", "cue": "Someone asks your group 'Hamjambo?' You answer: we are fine, thank you.", "q": "___, asante.", "options": ["Hatujambo", "Sijambo", "Hawajambo"], "answer": "Hatujambo", "full": "Hatujambo, asante.", "en": "We are fine, thank you.", "why": "hatu- is 'we'." },
+    { "id": "u01-x04", "type": "pick", "cue": "A younger person says 'Shikamoo' to you. What do you answer?", "options": ["Marahaba.", "Shikamoo.", "Sijambo."], "answer": "Marahaba.", "full": "Marahaba.", "en": "(the reply to Shikamoo)", "why": "Marahaba is the one fixed reply to Shikamoo." },
+    { "id": "u01-x05", "type": "change", "cue": "Say it to a group.", "q": "Asante sana.", "options": ["Asanteni sana.", "Asante sanani.", "Hamasante sana."], "answer": "Asanteni sana.", "full": "Asanteni sana.", "en": "Thank you all very much.", "why": "Add -ni to asante itself, not to sana." },
+    { "id": "u01-x06", "type": "change", "cue": "Say it to a group.", "q": "Karibu ndani.", "options": ["Karibuni ndani.", "Karibu ndanini.", "Hamkaribu ndani."], "answer": "Karibuni ndani.", "full": "Karibuni ndani.", "en": "Come in, all of you.", "why": "Karibu becomes karibuni for a group." },
+    { "id": "u01-x07", "type": "gap", "cue": "Are your children well?", "q": "Watoto wako ___?", "options": ["hawajambo", "hamjambo", "hatujambo"], "answer": "hawajambo", "full": "Watoto wako hawajambo?", "en": "Are your children well?", "why": "hawa- is 'they'." },
+    { "id": "u01-x08", "type": "gap", "cue": "Mother is well.", "q": "Mama ___.", "options": ["hajambo", "hujambo", "sijambo"], "answer": "hajambo", "full": "Mama hajambo.", "en": "Mother is well.", "why": "ha- is 'he' or 'she'." },
+    { "id": "u01-x09", "type": "pick", "cue": "You ask one person how they are.", "options": ["Habari yako?", "Habari zenu?", "Habari yangu?"], "answer": "Habari yako?", "full": "Habari yako?", "en": "How are you?", "why": "-ako is 'your' for one person. -angu is 'my'." },
+    { "id": "u01-x10", "type": "pick", "cue": "You ask three colleagues how they are.", "options": ["Habari zenu?", "Habari yako?", "Habari yake?"], "answer": "Habari zenu?", "full": "Habari zenu?", "en": "How are you all?", "why": "-enu is 'your' for a group. -ake is 'his' or 'her'." },
+    { "id": "u01-x11", "type": "gap", "cue": "How is work?", "q": "Habari ___ kazi?", "options": ["ya", "ni", "na"], "answer": "ya", "full": "Habari ya kazi?", "en": "How is work?", "why": "Habari ya... is 'news of...'." },
+    { "id": "u01-x12", "type": "change", "cue": "Change 'I' to 'we'.", "q": "Sijambo, asante.", "options": ["Hatujambo, asante.", "Hamjambo, asante.", "Hawajambo, asante."], "answer": "Hatujambo, asante.", "full": "Hatujambo, asante.", "en": "We are fine, thank you.", "why": "si- is 'I', hatu- is 'we'." },
+    { "id": "u01-x13", "type": "pick", "cue": "You leave someone who is still at work. Wish them well.", "options": ["Kazi njema!", "Marahaba!", "Hamjambo!"], "answer": "Kazi njema!", "full": "Kazi njema!", "en": "Have a good day at work!", "why": "Njema is 'good' in wishes: kazi njema, siku njema, safari njema." },
+    { "id": "u01-x14", "type": "gap", "cue": "Thank you all for the good work.", "q": "___ kwa kazi nzuri.", "options": ["Asanteni", "Karibuni", "Hamjambo"], "answer": "Asanteni", "full": "Asanteni kwa kazi nzuri.", "en": "Thank you all for the good work.", "why": "Asante + ni thanks a group." },
+    { "id": "u01-x15", "type": "change", "cue": "Say it to one person.", "q": "Karibuni ofisini.", "options": ["Karibu ofisini.", "Karibuni ofisi.", "Hukaribu ofisini."], "answer": "Karibu ofisini.", "full": "Karibu ofisini.", "en": "Welcome to the office.", "why": "Drop the -ni from karibuni. The -ni in ofisini stays: it means 'at'." },
+    { "id": "u01-x16", "type": "pick", "cue": "You want to know someone's name.", "options": ["Jina lako ni nani?", "Jina lako ni nini?", "Jina lako ni wapi?"], "answer": "Jina lako ni nani?", "full": "Jina lako ni nani?", "en": "What is your name?", "why": "Swahili asks 'who' (nani) for a name." }
+  ],
+  "missions": [
+    { "id": "u01-m1", "task": "Greet a guard or colleague, then ask one more question, about home or work, before you move on.", "lines": [
+      { "id": "u01-m1a", "sw": "Habari ya nyumbani?", "en": "How are things at home?" },
+      { "id": "u01-m1b", "sw": "Habari ya kazi?", "en": "How is work?" },
+      { "id": "u01-m1c", "sw": "Nafurahi kusikia hivyo.", "en": "I am glad to hear that." }
+    ] },
+    { "id": "u01-m2", "task": "Greet two or more people together with the group form, and thank them with the group form.", "lines": [
+      { "id": "u01-m2a", "sw": "Hamjambo?", "en": "How are you all?" },
+      { "id": "u01-m2b", "sw": "Habari zenu?", "en": "How are you all?" },
+      { "id": "u01-m2c", "sw": "Asanteni sana.", "en": "Thank you all very much." }
+    ] },
+    { "id": "u01-m3", "task": "Ask the name of someone you often see but have never asked. Use it when you say goodbye.", "lines": [
+      { "id": "u01-m3a", "sw": "Samahani, jina lako ni nani?", "en": "Excuse me, what is your name?" },
+      { "id": "u01-m3b", "sw": "Nimefurahi kukutana nawe.", "en": "I am pleased to meet you." },
+      { "id": "u01-m3c", "sw": "Kwaheri, tutaonana kesho.", "en": "Goodbye, see you tomorrow." }
+    ] }
+  ],
+  "rolePlay": {
+    "scene": "Monday morning at the gate of a workplace in Nairobi.",
+    "me": "someone arriving at work who wants to greet everyone properly",
+    "you": "Mzee Juma, an older guard who likes a proper greeting and always asks about home, work and children",
+    "extra": "Halfway through, two more guards join you, so that I have to greet a group."
+  }
+}
