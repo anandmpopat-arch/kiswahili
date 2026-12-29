@@ -4,17 +4,21 @@
 // when there is no signal or a very weak one. Audio: the saved copy first, because a clip never
 // changes (a corrected line gets a new file name).
 //
-// An old screen with new rules could break the app, so files of two versions are never mixed: the
-// saved copy is one complete version, and each start of the app uses one version only.
+// An old screen with new rules could break the app, so files of two versions are never mixed:
+// - The saved copy is one complete version, saved whole or not at all.
+// - Each start of the app uses one version. A newer one is fetched whole before the page opens.
+// - For some minutes after an update the website may still hand out an old file here and there. So
+//   version.json holds a fingerprint of every file, and a file that does not fit is refused.
+// - A new version has its own helper. It waits until the running app lets it take over (js/main.js).
 //
 // Other apps on this web address keep their own saved files; this one only ever deletes its own.
 
-const VERSION = '1.0.0';                       // must match version.json and js/version.js
-const APP = `kiswahili-app-${VERSION}`;
+const VERSION = '1.0.1';                       // must match version.json and js/version.js
+const COPIES = 'kiswahili-app-', APP = COPIES + VERSION;
 const AUDIO = 'kiswahili-audio';
 const SCOPE = new URL('./', self.location).pathname;
 const WAIT = 4000;                             // milliseconds to wait for the network
-const WAIT_NEW = 12000;                        // and for all the files of a newer version
+const WAIT_NEW = 8000;                         // and then for all the files of a newer version
 
 const FILES = [
   './', 'manifest.webmanifest', 'version.json', 'licences.txt',
@@ -30,11 +34,18 @@ const FILES = [
 ];
 
 // A file from the network, all of it: a weak signal can break off half-way.
-async function bring(path, cache = 'no-cache') {
+async function bring(path, print = '', cache = 'no-cache') {
   const answer = await fetch(path, { cache, credentials: 'same-origin' });
   if (!answer.ok) throw new Error(`${path}: ${answer.status}`);
-  return new Response(await answer.arrayBuffer(), { headers: { 'Content-Type': answer.headers.get('Content-Type') } });
+  return fits(new Response(await answer.arrayBuffer(), { headers: { 'Content-Type': answer.headers.get('Content-Type') } }), print);
 }
+async function fits(answer, print) {
+  if (!print) return answer;
+  const sum = new Uint8Array(await crypto.subtle.digest('SHA-256', await answer.clone().arrayBuffer()));
+  if (!Array.from(sum, b => b.toString(16).padStart(2, '0')).join('').startsWith(print)) throw new Error('A file of another version');
+  return answer;
+}
+const newer = (a, b) => a.localeCompare(b, 'en', { numeric: true }) > 0;      // counts, so that ten is newer than nine
 const saved = async path => (await caches.open(APP)).match(path);
 function soon(ms, work) {
   let timer;
@@ -42,29 +53,32 @@ function soon(ms, work) {
   return Promise.race([work, late]).finally(() => clearTimeout(timer));
 }
 
-// The version number at the end of each address makes sure the website does not answer with an older
-// copy just after a new version has been published.
-const fresh = file => bring(`${file}?v=${VERSION}`, 'reload');
+// The version number at the end of the address keeps the phone's own stored answers out of this.
+const fresh = (file, print) => bring(`${file}?v=${VERSION}`, print, 'reload');
 
 // All files are fetched before the first one is saved. Safari loses files without a word when a second
 // try goes on with what a first, failed one has saved, and the app would then not open without a signal.
 self.addEventListener('install', event => event.waitUntil((async () => {
-  if ((await (await fresh('version.json')).json()).version !== VERSION) throw new Error('The website is still changing over');
-  const files = await Promise.all(FILES.map(fresh));
+  if ((await caches.keys()).some(name => name.startsWith(COPIES) && newer(name.slice(COPIES.length), VERSION))) throw new Error('A newer version is here already');
+  const { version, prints = {} } = await (await fresh('version.json')).json();
+  if (version !== VERSION) throw new Error('The website is still changing over');
+  const files = await Promise.all(FILES.map(file => fresh(file, prints[file])));
   await caches.delete(APP);
   const cache = await caches.open(APP);
   await Promise.all(FILES.map((file, i) => cache.put(file, files[i])));
-  await self.skipWaiting();
 })()));
 
+// The app says this when all files of its own start have arrived.
+self.addEventListener('message', event => { if (event.data === 'take over') self.skipWaiting(); });
+
 // Should a file of the saved copy be missing all the same, it is fetched again.
-async function mend() {
+async function mend(prints = {}) {
   const cache = await caches.open(APP);
-  for (const file of FILES) if (!(await cache.match(file))) await cache.put(file, await fresh(file));
+  for (const file of FILES) if (!(await cache.match(file))) await cache.put(file, await fresh(file, prints[file]));
 }
 
 self.addEventListener('activate', event => event.waitUntil((async () => {
-  for (const name of await caches.keys()) if (name.startsWith('kiswahili-app-') && name !== APP) await caches.delete(name);
+  for (const name of await caches.keys()) if (name.startsWith(COPIES) && newer(VERSION, name.slice(COPIES.length))) await caches.delete(name);
   await self.clients.claim();
 })()));
 
@@ -79,41 +93,46 @@ self.addEventListener('fetch', event => {
 
 // Where this start of the app gets its files:
 //   'same'   the website has the version that is saved here: the network, or the saved copy if it is slow
-//   'newer'  it has a newer version: all from the network, or not at all
-//   'saved'  no signal, or a very weak one: all from the saved copy
-let source = 'same', newest = '', deadline = 0;
-let failed = 0;                                // when a newer version last failed to arrive
+//   'newer'  it has a newer version, and all of that is here: the parcel
+//   'saved'  no signal, a very weak one, or only a part of the newer version: the saved copy
+let start = { source: 'same' }, starts = 0;
 
 async function page() {
-  if (Date.now() - failed > 30000) try {
-    const [first, version] = await soon(WAIT, Promise.all([bring('./'), bring('version.json')]));
-    newest = (await version.json()).version;
-    source = newest === VERSION ? 'same' : 'newer';
-    deadline = Date.now() + WAIT_NEW;
-    return source === 'same' ? first : await soon(WAIT, bring(`./?v=${newest}`));
+  const me = ++starts, decide = how => { if (me === starts) start = how; };      // of two starts at once, the later counts
+  try {
+    const [first, website] = await soon(WAIT, Promise.all([bring('./'), bring('version.json').then(r => r.json())]));
+    const { version, prints = {} } = website;
+    if (newer(VERSION, version)) throw new Error('An old answer');
+    await fits(first, prints['./']);
+    if (version === VERSION) decide({ source: 'same', prints });
+    else {
+      const names = Object.keys(prints).filter(name => /^(css|js|content)\//.test(name));
+      const files = await soon(WAIT_NEW, Promise.all(names.map(name => bring(`${name}?v=${version}`, prints[name]))));
+      decide({ source: 'newer', parcel: new Map(names.map((name, i) => [name, files[i]])) });
+    }
+    return first;
   } catch { /* the saved copy, then */ }
-  source = 'saved';
+  decide({ source: 'saved' });
   return (await saved('./')) || bring('./').catch(() => Response.error());
 }
 
 async function file(path) {
-  if (source === 'newer') {
-    // If one file is missing, the app cannot start. It then starts again by itself (js/boot.js), and
-    // page() sees that it failed and turns to the saved copy.
-    return soon(Math.max(WAIT, deadline - Date.now()), bring(`${path}?v=${newest}`)).catch(() => { failed = Date.now(); return Response.error(); });
-  }
+  const now = start, { source, prints = {}, parcel } = now;
+  if (source === 'newer') return parcel.get(path)?.clone() || bring(path).catch(() => Response.error());
   const copy = await saved(path);
-  if (!copy) return bring(path).catch(() => Response.error());
+  if (!copy) return bring(path, prints[path]).catch(() => Response.error());
   if (source === 'saved') return copy;
-  return soon(WAIT, bring(path)).catch(() => { source = 'saved'; return copy; });      // one slow file is enough of a sign
+  return soon(WAIT, bring(path, prints[path])).catch(() => {      // one slow or wrong file is enough of a sign
+    if (start === now) start = { source: 'saved' };
+    return copy;
+  });
 }
 
 // The running app asks whether there is a newer version. Only the website knows, so there is no saved answer.
 async function askVersion(event) {
   try {
-    const answer = await soon(2 * WAIT, bring('version.json')), { version } = await answer.clone().json();
-    failed = 0;
-    if (version === VERSION) event.waitUntil(mend().catch(() => { /* next time, then */ }));
+    const answer = await soon(2 * WAIT, bring('version.json')), { version, prints } = await answer.clone().json();
+    if (version === VERSION) event.waitUntil(mend(prints).catch(() => { /* next time, then */ }));
     return answer;
   } catch { return Response.error(); }
 }

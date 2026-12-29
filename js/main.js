@@ -194,8 +194,9 @@ async function checkVersion(now = false) {
   try {
     const { version } = await (await fetch('version.json', { cache: 'no-store' })).json();
     checked = Date.now();
-    if (version && version !== VERSION && !app.newVersion) {
-      await Promise.race([newCopy(), pause(15000)]).catch(() => { /* then the tap fetches it */ });
+    // Just after an update the website may still give an older number, which is no news.
+    if (version?.localeCompare(VERSION, 'en', { numeric: true }) > 0 && !app.newVersion) {
+      await Promise.race([newHelper(), pause(15000)]);                   // if it fails, the tap fetches the new version
       if (!app.newVersion && root.querySelector('.tabs')) root.prepend(versionBar());      // no redraw: someone may be typing
       app.newVersion = true;
     }
@@ -205,16 +206,20 @@ async function checkVersion(now = false) {
 const versionBar = () => h('button', { type: 'button', class: 'new-version', onclick: async () => { await app.save(); location.reload(); } }, 'New version, tap to reload');
 
 // The helper that keeps the offline copy (sw.js). If its first try failed, this gives it another one.
-const offlineCopy = () => navigator.serviceWorker?.register('sw.js', { updateViaCache: 'none' }).then(r => r.update()).catch(() => {});
-
-// A new version comes with its own helper, which saves all of it and then takes over. The message waits
-// for that. The tap then works even without a signal, and never lands in the middle of the change, which
-// could show the old version once more.
+// A new version comes with its own helper. That one saves all of it, and then waits until it is let in
+// here. This must only be called once all files of this start have arrived: a helper that takes over
+// earlier would add files of the new version to it. The message above waits for all this. The tap then
+// works even without a signal, and never lands in the middle of the change.
 const pause = ms => new Promise(done => setTimeout(done, ms));
-async function newCopy() {
-  await offlineCopy();
-  const helper = await navigator.serviceWorker?.getRegistration();
-  for (let i = 0; i < 150 && (helper?.installing || helper?.waiting || helper?.active?.state === 'activating'); i++) await pause(100);
+async function newHelper() {
+  try {
+    const helper = await navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' });
+    await helper.update().catch(() => {});
+    for (let i = 0; i < 150 && (helper.installing || helper.waiting || helper.active?.state === 'activating'); i++) {
+      helper.waiting?.postMessage('take over');
+      await pause(100);
+    }
+  } catch { /* no helper here, or no signal: the next start tries again */ }
 }
 
 // ---------- start ----------
@@ -253,9 +258,9 @@ async function start() {
   // Without its style sheet the app would be bare text. If it did not arrive, js/boot.js starts again.
   const dressed = () => getComputedStyle(document.documentElement).getPropertyValue('--bg');
   if (!dressed()) await new Promise(done => document.querySelector('link[rel=stylesheet]').addEventListener('load', done));
-  offlineCopy();
   audio.unlockOnTap();
   const loading = loadCourse();
+  loading.then(newHelper, () => {});
   try { app.state = await readSaved(); } catch (e) {
     loading.catch(() => {});
     if (!(e instanceof TooNew) && window.kiswahiliAgain?.()) return;      // starting again often helps
@@ -306,7 +311,7 @@ document.addEventListener('visibilitychange', async () => {
   const typing = [...root.querySelectorAll('input[type=text]')].some(box => box.value);
   if (newDay && !typing) render();
   checkVersion();
-  offlineCopy();
+  newHelper();
 });
 
 start().catch(e => { console.error(e); document.dispatchEvent(new CustomEvent('kiswahili-trouble', { detail: e.message })); });

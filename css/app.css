@@ -55,6 +55,10 @@ small { font-size: 14px; color: var(--soft); }
 a { color: var(--accent); }
 .sw { font-family: var(--serif); }
 .loading { padding: 40vh 16px 0; text-align: center; color: var(--soft); font-size: 24px; }
+/* A way out that needs no script. It appears only when the start takes very long. */
+.late { padding: 24px 16px; text-align: center; animation: late 1ms 12s backwards; }
+.late a { display: inline-block; padding: 12px; }
+@keyframes late { from { visibility: hidden; } }
 
 /* ---------- buttons ---------- */
 
