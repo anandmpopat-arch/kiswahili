@@ -126,7 +126,8 @@ async function flagSheet(app, id) {
 // Turns **bold** and blank lines into real bold text and paragraphs.
 export const rich = text => text.split('\n\n').map(p => h('p', {}, p.split('**').map((t, i) => (i % 2 ? h('b', {}, t) : t))));
 
-export const patternTable = t => h('div', { class: 'table-box' }, h('table', {},
+// On the narrowest screens a wide table moves sideways. With "tabindex" a keyboard can do that, too.
+export const patternTable = t => h('div', { class: 'table-box', tabindex: '0' }, h('table', {},
   t.caption && h('caption', {}, t.caption),
   h('thead', {}, h('tr', {}, t.head.map(c => h('th', { scope: 'col' }, c)))),
   h('tbody', {}, t.rows.map(r => h('tr', {}, r.map((c, i) => h(i ? 'td' : 'th', i ? {} : { scope: 'row' }, c)))))));

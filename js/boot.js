@@ -1,14 +1,16 @@
 // A small safety net, loaded before everything else. If the app cannot start (for example because a
 // file did not arrive on a weak signal), it starts again by itself, once. After that it shows a button.
 (function () {
-  var started = false;
+  var started = false, leaving = false;
   window.kiswahiliStarted = function () {
     started = true;
     try { sessionStorage.removeItem('again'); } catch (e) { /* fine */ }
   };
   // Says whether it is starting again. Never twice in a row, so it cannot go round in circles.
   window.kiswahiliAgain = function () {
+    if (leaving) return true;                    // two files can fail at the same moment
     try { if (sessionStorage.getItem('again')) return false; sessionStorage.setItem('again', '1'); } catch (e) { return false; }
+    leaving = true;
     location.reload();
     return true;
   };

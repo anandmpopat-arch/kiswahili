@@ -170,7 +170,7 @@ const saved = async () => new Set((await (await caches.open(SAVED)).keys()).map(
 // The saved copy of a clip. If there is none yet, it is fetched and saved first.
 async function bring(name) {
   const url = clipUrl(name), cache = 'caches' in window ? await caches.open(SAVED).catch(() => null) : null;
-  const copy = await cache?.match(url);
+  const copy = await cache?.match(url).catch(() => null);
   if (copy) return copy;
   const answer = await fetch(url);
   if (answer.status !== 200) throw new Error(`${name}: ${answer.status}`);
@@ -192,12 +192,17 @@ async function hold(name) {
   return ready.get(name);
 }
 
+let resting = false;
+export const rest = yes => { resting = yes; };             // a new version is about to take over (js/main.js)
 async function saveClips(names) {
   if (!('caches' in window)) return 0;
   const have = await saved(), todo = names.filter(n => !have.has(clipUrl(n)));
   let failed = 0;
   await Promise.all(Array.from({ length: 4 }, async () => {
-    while (todo.length) await bring(todo.shift()).catch(() => { failed++; });
+    while (todo.length) {
+      if (resting) await new Promise(done => setTimeout(done, 100));
+      else await Promise.race([bring(todo.shift()), new Promise((_, no) => setTimeout(no, 60000))]).catch(() => { failed++; });      // one lost answer must not hold up the rest
+    }
   }));
   return failed;
 }

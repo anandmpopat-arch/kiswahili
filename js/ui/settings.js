@@ -31,7 +31,6 @@ export function settingsScreen(app) {
       h('div', { class: 'pair' }, button('Export', () => app.exportBackup()), button('Import', () => app.importBackup())),
       h('small', {}, 'Export opens the share sheet. Choose Save to Files.'),
       state.backup.undo && button('Undo the last import', () => app.undoImport(), 'quiet')),
-    offline(app),
     h('div', { class: 'list' },
       page('My flags', 'flags', state.flags.length),
       page('Needs check', 'check', course.needsCheck().length),
@@ -45,9 +44,10 @@ export function settingsScreen(app) {
       const newer = await app.checkVersion(true);
       b.disabled = false;
       b.textContent = words;
-      if (newer) scrollTo({ top: 0, behavior: 'smooth' });                             // the message is at the top
-      else toast(newer === null ? 'No connection. Try again later.' : 'You have the newest version.');
-    }, 'quiet'));
+      if (newer === true) scrollTo({ top: 0, behavior: 'smooth' });                    // the message is at the top
+      else toast(newer === null ? 'No connection. Try again later.' : newer ? 'A new version is on its way. You will see a message when it is ready.' : 'You have the newest version.');
+    }, 'quiet'),
+    offline(app));                   // the last one: it grows a moment later, and nothing may move away under a finger
 }
 
 const top = (app, title) => h('div', { class: 'back' }, iconButton('back', 'Back', () => app.back()), h('h1', {}, title));

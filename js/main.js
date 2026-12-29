@@ -187,39 +187,60 @@ async function replaceState(state) {
 
 // ---------- new versions ----------
 
-// Is there a newer version? true, false, or null if the website cannot be reached.
-let checked = 0;
+// Is there a newer version? true (it is on this phone), 'coming' (not all of it has arrived), false, or
+// null if the website cannot be reached.
+let checked = 0, coming = null;
 async function checkVersion(now = false) {
-  if (!now && Date.now() - checked < 60000) return app.newVersion;
+  if (app.newVersion || (!now && Date.now() - checked < 60000)) return app.newVersion;
   try {
-    const { version } = await (await fetch('version.json', { cache: 'no-store' })).json();
+    const { version } = await within(10000, fetch('version.json', { cache: 'no-store' }).then(r => r.json()));
     checked = Date.now();
     // Just after an update the website may still give an older number, which is no news.
-    if (version?.localeCompare(VERSION, 'en', { numeric: true }) > 0 && !app.newVersion) {
-      await Promise.race([newHelper(), pause(15000)]);                   // if it fails, the tap fetches the new version
-      if (!app.newVersion && root.querySelector('.tabs')) root.prepend(versionBar());      // no redraw: someone may be typing
-      app.newVersion = true;
+    if (!(version?.localeCompare(VERSION, 'en', { numeric: true }) > 0)) return false;
+    coming ||= fetchVersion(version).catch(() => {}).finally(() => { coming = null; });
+    await Promise.race([coming, pause(15000)]);
+    return app.newVersion || 'coming';
+  } catch { return null; }
+}
+// On a weak signal the first try can fail, so there are a few more while the app stays open. The message
+// appears only when the helper of the new version is in charge. It has all the files, so the tap works
+// even without a signal. A tap in the middle of the change could mix two versions.
+async function fetchVersion(version) {
+  for (const wait of [0, 5000, 20000, 60000]) {
+    await pause(wait);
+    await newHelper();
+    for (let i = 0; i < 5; i++) {
+      const inCharge = await within(3000, fetch('helper').then(r => (r.ok ? r.text() : ''))).catch(() => '');
+      if (inCharge.localeCompare(version, 'en', { numeric: true }) >= 0) {
+        app.newVersion = true;
+        if (root.querySelector('.tabs')) root.prepend(versionBar());      // no redraw: someone may be typing
+        return;
+      }
+      await pause(300);
     }
-  } catch { return app.newVersion || null; }
-  return app.newVersion;
+  }
 }
 const versionBar = () => h('button', { type: 'button', class: 'new-version', onclick: async () => { await app.save(); location.reload(); } }, 'New version, tap to reload');
 
+// While the helpers change over, Safari can lose an answer. So nothing here waits for one for ever.
+const pause = ms => new Promise(done => setTimeout(done, ms));
+const within = (ms, work) => Promise.race([work, pause(ms).then(() => { throw new Error('No answer'); })]);
+
 // The helper that keeps the offline copy (sw.js). If its first try failed, this gives it another one.
 // A new version comes with its own helper. That one saves all of it, and then waits until it is let in
-// here. This must only be called once all files of this start have arrived: a helper that takes over
-// earlier would add files of the new version to it. The message above waits for all this. The tap then
-// works even without a signal, and never lands in the middle of the change.
-const pause = ms => new Promise(done => setTimeout(done, ms));
+// here. This is only called once all files of this start have arrived, so it never disturbs a start.
 async function newHelper() {
   try {
-    const helper = await navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' });
-    await helper.update().catch(() => {});
-    for (let i = 0; i < 150 && (helper.installing || helper.waiting || helper.active?.state === 'activating'); i++) {
+    const helpers = navigator.serviceWorker, helper = await within(20000, helpers.register('sw.js', { updateViaCache: 'none' }));
+    await within(30000, helper.update()).catch(() => {});
+    for (let i = 0; i < 3000 && (helper.installing || helper.waiting || helper.active?.state === 'activating'); i++) {
       helper.waiting?.postMessage('take over');
+      audio.rest(Boolean(helper.waiting));       // it is not let in while clips are on their way through the old one
       await pause(100);
     }
+    for (let i = 0; i < 30 && helpers.controller && helpers.controller !== helper.active; i++) await pause(100);      // until this page knows it, too
   } catch { /* no helper here, or no signal: the next start tries again */ }
+  audio.rest(false);
 }
 
 // ---------- start ----------
@@ -259,8 +280,10 @@ async function start() {
   const dressed = () => getComputedStyle(document.documentElement).getPropertyValue('--bg');
   if (!dressed()) await new Promise(done => document.querySelector('link[rel=stylesheet]').addEventListener('load', done));
   audio.unlockOnTap();
-  const loading = loadCourse();
-  loading.then(newHelper, () => {});
+  const loading = loadCourse(), helped = loading.then(() => {
+    navigator.serviceWorker?.controller?.postMessage('all here');      // from now on a new helper may take over
+    return newHelper();
+  }, () => {});
   try { app.state = await readSaved(); } catch (e) {
     loading.catch(() => {});
     if (!(e instanceof TooNew) && window.kiswahiliAgain?.()) return;      // starting again often helps
@@ -283,6 +306,7 @@ async function start() {
   store.dailyCopy(app.state, today());
   checkVersion();
   if (needsHomeScreen()) return;                              // do not fill Safari's storage as well
+  await Promise.race([helped, pause(15000)]);                 // the app itself first, then its sound
   // The sound of this unit and the next, then of the earlier ones: they are what the reviews play. What
   // is saved already is skipped, so this only has work to do on a new phone or after an update.
   const { units } = app.course, at = units.indexOf(currentUnit(app.state, app.course)), now = at < 0 ? units.length : at;
